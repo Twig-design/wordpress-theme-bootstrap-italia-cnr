@@ -11,7 +11,7 @@
  * `php bin/check-bi-version.php` fa la stessa verifica da riga di comando.
  */
 if (!defined('italiawp3_BOOTSTRAP_ITALIA_VERSION')) {
-    define('italiawp3_BOOTSTRAP_ITALIA_VERSION', '2.18.3');
+    define('italiawp3_BOOTSTRAP_ITALIA_VERSION', '3.0.0-beta.1');
 }
 
 /**
@@ -56,13 +56,6 @@ if (!function_exists('italiawp3_theme_style')) :
 
         // theme style
         wp_enqueue_style('italiawp3-bootstrap-italia.min', get_template_directory_uri() . '/static/css/bootstrap-italia.min.css', array(), italiawp3_BOOTSTRAP_ITALIA_VERSION);
-
-        // Layer di compatibilita' con la resa di bootstrap-italia 1.6.4.
-        // DEVE stare subito dopo bootstrap-italia e PRIMA dei fogli del tema: i ~380
-        // !important di tema/interne/sezioni/home/adjustments sono scritti contro
-        // l'output della 1.x, e questo foglio glielo ripristina. Vedi il file per il
-        // dettaglio dei blocchi e il motivo per cui non usa !important.
-        wp_enqueue_style('italiawp3-bi1-compat', get_template_directory_uri() . '/static/css/bi1-compat.css', array('italiawp3-bootstrap-italia.min'), italiawp3_BOOTSTRAP_ITALIA_VERSION);
 
         wp_enqueue_style('italiawp3-owl.carousel.min', get_template_directory_uri() . '/static/css/owl.carousel.min.css', array());
         wp_enqueue_style('italiawp3-owl.theme.default.min', get_template_directory_uri() . '/static/css/owl.theme.default.min.css', array());

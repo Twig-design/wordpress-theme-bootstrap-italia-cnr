@@ -1721,7 +1721,7 @@ img.spidback {
     color: var(--iwp-su-primario, #fff) !important;
     padding: 12px 60px;
     background: var(--iwp-primario, #4E7E5B);
-    font-family: "Titillium Web",Geneva,Tahoma,sans-serif;
+    font-family: "Source Sans Pro",Geneva,Tahoma,sans-serif;
 }
 
 .btn-iscriviti:hover {
@@ -1742,7 +1742,7 @@ img.spidback {
     color: #fff;
     padding: 10px 0;
     background-color: #0064D3;
-    font-family: "Titillium Web",Geneva,Tahoma,sans-serif;
+    font-family: "Source Sans Pro",Geneva,Tahoma,sans-serif;
     border-radius: 4px;
     font-size: 1.500em;
     width: 100%;
