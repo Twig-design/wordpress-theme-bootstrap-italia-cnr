@@ -91,7 +91,7 @@ if ($the_query->have_posts()) : while ($the_query->have_posts()) : $the_query->t
         
         <div class="row">
             <div class="col-md-12 veditutti">
-                <a href="<?php echo get_post_type_archive_link('gallerie'); ?>" title="<?php echo __('Go to the page','italiawp3'); ?>: <?php echo __('Galleries','italiawp3'); ?>" class="btn btn-default btn-verde">
+                <a href="<?php echo get_post_type_archive_link('gallerie'); ?>" title="<?php echo __('Go to the page','italiawp3'); ?>: <?php echo __('Galleries','italiawp3'); ?>" class="btn btn-outline-primary btn-verde">
                     <?php echo __('All galleries','italiawp3'); ?>
                 </a>
             </div>

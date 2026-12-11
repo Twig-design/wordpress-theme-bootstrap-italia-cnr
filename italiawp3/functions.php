@@ -357,11 +357,11 @@ function italiawp3_create_breadcrumbs() {
     if (!is_home() && !is_front_page()) {
         echo '<section id="briciole"><div class="container"><div class="row">';
         echo '<div class="offset-lg-1 col-lg-9 col-md-12">';
-        echo '<nav class="breadcrumb-container" aria-label="breadcrumb"><ol class="breadcrumb">';
+        echo '<nav class="breadcrumb" aria-label="breadcrumb"><ol class="breadcrumb">';
 
         global $post;
         $homeLink = get_bloginfo('url');
-        echo '<li class="breadcrumb-item"><a href="' . $homeLink . '">' . $home . '</a><span class="separator">/</span></li>';
+        echo '<li class="breadcrumb-item"><a href="' . $homeLink . '">' . $home . '</a></li>';
 
         if (is_category()) {
             global $wp_query;
@@ -373,11 +373,11 @@ function italiawp3_create_breadcrumbs() {
                 echo get_category_parents($parentCat, TRUE, ' ');
             echo $before . single_cat_title('', false) . $after;
         } elseif (is_day()) {
-            echo '<li class="breadcrumb-item"><a href="' . get_year_link(get_the_time('Y')) . '">' . get_the_time('Y') . '</a><span class="separator">/</span></li>';
-            echo '<li class="breadcrumb-item"><a href="' . get_month_link(get_the_time('Y'), get_the_time('m')) . '">' . get_the_time('F') . '</a><span class="separator">/</span></li>';
+            echo '<li class="breadcrumb-item"><a href="' . get_year_link(get_the_time('Y')) . '">' . get_the_time('Y') . '</a></li>';
+            echo '<li class="breadcrumb-item"><a href="' . get_month_link(get_the_time('Y'), get_the_time('m')) . '">' . get_the_time('F') . '</a></li>';
             echo $before . get_the_time('d') . $after;
         } elseif (is_month()) {
-            echo '<li class="breadcrumb-item"><a href="' . get_year_link(get_the_time('Y')) . '">' . get_the_time('Y') . '</a><span class="separator">/</span></li>';
+            echo '<li class="breadcrumb-item"><a href="' . get_year_link(get_the_time('Y')) . '">' . get_the_time('Y') . '</a></li>';
             echo $before . get_the_time('F') . $after;
         } elseif (is_year()) {
             echo $before . get_the_time('Y') . $after;
@@ -385,12 +385,12 @@ function italiawp3_create_breadcrumbs() {
             if (get_post_type() != 'post') {
                 $post_type = get_post_type_object(get_post_type());
                 $slug = $post_type->rewrite;
-                echo '<li class="breadcrumb-item"><a href="' . $homeLink . '/' . $slug['slug'] . '/">' . $post_type->labels->singular_name . '</a><span class="separator">/</span></li>';
+                echo '<li class="breadcrumb-item"><a href="' . $homeLink . '/' . $slug['slug'] . '/">' . $post_type->labels->singular_name . '</a></li>';
                 echo $before . get_the_title() . $after;
             } else {
                 $cat = get_the_category();
                 $cat = $cat[0];
-                echo '<li class="breadcrumb-item"><a href="' . get_term_link($cat->cat_ID, false) . '">' . $cat->cat_name . '</a><span class="separator">/</span></li>';
+                echo '<li class="breadcrumb-item"><a href="' . get_term_link($cat->cat_ID, false) . '">' . $cat->cat_name . '</a></li>';
                 echo $before . get_the_title() . $after;
             }
         } elseif (!is_single() && !is_page() && get_post_type() != 'post' && !is_404() && !is_search()) {
@@ -401,7 +401,7 @@ function italiawp3_create_breadcrumbs() {
             $cat = get_the_category($parent->ID);
             $cat = $cat[0];
             echo get_category_parents($cat, TRUE, ' ');
-            echo '<li class="breadcrumb-item"><a href="' . get_permalink($parent) . '">' . $parent->post_title . '</a><span class="separator">/</span></li>';
+            echo '<li class="breadcrumb-item"><a href="' . get_permalink($parent) . '">' . $parent->post_title . '</a></li>';
             echo $before . get_the_title() . $after;
         } elseif (is_page() && !$post->post_parent) {
             echo $before . get_the_title() . $after;
@@ -410,7 +410,7 @@ function italiawp3_create_breadcrumbs() {
             $breadcrumbs = array();
             while ($parent_id) {
                 $page = get_page($parent_id);
-                $breadcrumbs[] = '<li class="breadcrumb-item"><a href="' . get_permalink($page->ID) . '">' . get_the_title($page->ID) . '</a><span class="separator">/</span></li>';
+                $breadcrumbs[] = '<li class="breadcrumb-item"><a href="' . get_permalink($page->ID) . '">' . get_the_title($page->ID) . '</a></li>';
                 $parent_id = $page->post_parent;
             }
             $breadcrumbs = array_reverse($breadcrumbs);

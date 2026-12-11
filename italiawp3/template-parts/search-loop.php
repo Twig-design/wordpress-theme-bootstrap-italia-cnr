@@ -45,7 +45,7 @@
                         <div class="col-md-12 cerca-risultati d-md-block d-none" role="status">
                             <?php echo esc_html($wp_query->found_posts); ?> <?php echo __('results found','italiawp3'); ?>
                         </div>
-                        <div class="col-12 sr-only d-md-none" role="status">
+                        <div class="col-12 visually-hidden d-md-none" role="status">
                             <?php echo esc_html($wp_query->found_posts); ?> <?php echo __('results found','italiawp3'); ?>
                         </div>
                     </div>

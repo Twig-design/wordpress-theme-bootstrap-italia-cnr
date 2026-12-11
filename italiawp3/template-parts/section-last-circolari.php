@@ -101,7 +101,7 @@ if ($the_query->have_posts()) : while ($the_query->have_posts()) : $the_query->t
             
             <div class="row mt32">
                 <div class="col-md-12 veditutti">
-                    <a href="<?php echo get_post_type_archive_link('circolari'); ?>" title="<?php echo __('Go to the page','italiawp3'); ?>: <?php echo __('Circulars','italiawp3'); ?>" class="btn btn-default btn-verde">
+                    <a href="<?php echo get_post_type_archive_link('circolari'); ?>" title="<?php echo __('Go to the page','italiawp3'); ?>: <?php echo __('Circulars','italiawp3'); ?>" class="btn btn-outline-primary btn-verde">
                         <?php echo __('See all','italiawp3'); ?>
                     </a>
                 </div>

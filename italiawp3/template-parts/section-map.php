@@ -38,7 +38,7 @@
      */
     ?>
     <button type="button" class="map-wrap">
-        <span class="sr-only"><?php echo __('Activate the map to interact with it','italiawp3'); ?></span>
+        <span class="visually-hidden"><?php echo __('Activate the map to interact with it','italiawp3'); ?></span>
     </button>
     <iframe src="<?php echo sanitize_text_field(get_option('dettagli-map')); ?>"
             title="<?php echo esc_attr__('Interactive Map','italiawp3'); ?>"

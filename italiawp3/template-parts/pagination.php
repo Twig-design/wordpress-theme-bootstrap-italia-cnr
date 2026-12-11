@@ -16,7 +16,7 @@
                 <?php echo get_previous_posts_link('<svg class="icon" aria-hidden="true" focusable="false">
                                                         <use xlink:href="'. esc_url( get_template_directory_uri() ).'/static/img/bootstrap-italia.svg#it-chevron-left"></use>
                                                     </svg>
-                                                    <span class="sr-only">'.__('Previous page','italiawp3').'</span>'); ?>
+                                                    <span class="visually-hidden">'.__('Previous page','italiawp3').'</span>'); ?>
             </li>
         <?php
             $pages = paginate_links(array(
@@ -40,7 +40,7 @@
                 <?php echo get_next_posts_link('<svg class="icon" aria-hidden="true" focusable="false">
                   <use xlink:href="'. esc_url( get_template_directory_uri() ).'/static/img/bootstrap-italia.svg#it-chevron-right"></use>
                   </svg>
-                  <span class="sr-only">'.__('Next page','italiawp3').'</span>'); ?>
+                  <span class="visually-hidden">'.__('Next page','italiawp3').'</span>'); ?>
             </li>
         </ul>
     </nav>

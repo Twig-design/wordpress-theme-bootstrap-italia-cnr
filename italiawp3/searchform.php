@@ -13,9 +13,9 @@ $italiawp3_search_id = wp_unique_id('italiawp3-search-field-');
 ?>
 <div class="cerca">
 <form class="Form" method="get" role="search" data-element="search-modal" action="<?php echo esc_url(home_url('/')); ?>">
-    <label class="sr-only" for="<?php echo esc_attr($italiawp3_search_id); ?>"><?php echo __('Search','italiawp3'); ?></label>
+    <label class="visually-hidden" for="<?php echo esc_attr($italiawp3_search_id); ?>"><?php echo __('Search','italiawp3'); ?></label>
     <input type="text" id="<?php echo esc_attr($italiawp3_search_id); ?>" value="" name="s" placeholder="<?php echo esc_attr__('Search','italiawp3'); ?>" required>
-    <button class="btn btn-default btn-cerca pull-right" name="submit" aria-label="<?php echo esc_attr__('Search','italiawp3'); ?>">
+    <button class="btn btn-outline-primary btn-cerca float-end" name="submit" aria-label="<?php echo esc_attr__('Search','italiawp3'); ?>">
         <svg class="icon" aria-hidden="true" focusable="false">
         <use xlink:href="<?php echo esc_url( get_template_directory_uri() ); ?>/static/img/ponmetroca.svg#ca-search"></use>
         </svg>

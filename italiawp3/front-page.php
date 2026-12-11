@@ -9,7 +9,7 @@ get_header();
  * reader, cosi' la struttura e' corretta senza toccare la grafica.
  */
 printf(
-    '<h1 class="sr-only">%s</h1>',
+    '<h1 class="visually-hidden">%s</h1>',
     esc_html(get_bloginfo('name'))
 );
 

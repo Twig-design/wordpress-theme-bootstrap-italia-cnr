@@ -26,7 +26,7 @@
                     
                     <div class="row mt32">
                         <div class="col-md-12 veditutti">
-                            <a href="<?php echo esc_url(home_url('/')); ?>" class="btn btn-default btn-verde"><?php echo __('Back to Home','italiawp3'); ?></a>
+                            <a href="<?php echo esc_url(home_url('/')); ?>" class="btn btn-outline-primary btn-verde"><?php echo __('Back to Home','italiawp3'); ?></a>
                         </div>
                     </div>
                 </div>
