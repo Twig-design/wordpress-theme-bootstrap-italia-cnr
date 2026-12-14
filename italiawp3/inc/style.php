@@ -63,7 +63,9 @@ function italiawp3_dymanic_styles() {
     $color_teal_50 = "#65dcdf";
     $color_teal_70 = "#004a4d";
     
-    $main_color = get_option('italiawp3_main_color', '#06c');
+    // Colore primario di default: blu primario del design system CNR (#002F5F).
+    // Se nel customizer e' gia' stato salvato un colore (es. #06c), vince quello.
+    $main_color = get_option('italiawp3_main_color', '#002f5f');
     $main_color_HSL = hex2hsl($main_color);
     //$hex = hsl2hex($main_color_HSL);
       
