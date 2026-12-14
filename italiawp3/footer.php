@@ -11,7 +11,7 @@
 
     <footer class="it-footer" id="footer">
         <div class="it-footer-main">
-            <div class="container">
+            <div class="container-xxl">
 
                 <section class="pb-4">
                     <div class="row clearfix">
@@ -130,7 +130,7 @@
         </div>
 
         <div class="it-footer-small-prints clearfix">
-            <div class="container">
+            <div class="container-xxl">
                 <ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
                     <li class="list-inline-item"><a href="#">Media policy</a></li>
                     <li class="list-inline-item">
