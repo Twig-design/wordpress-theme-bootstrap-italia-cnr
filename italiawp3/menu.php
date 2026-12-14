@@ -146,3 +146,129 @@
     </div>
 </div>
 <!-- Fine Navbar -->
+
+<!-- Inizio Audience Bar (Esplora come + I dipartimenti), come nell'esempio della documentazione -->
+<?php
+$cnr_audience_logo = get_stylesheet_directory_uri() . '/images/stemma-default.png';
+$cnr_logo_id = get_theme_mod('custom_logo');
+if (has_custom_logo()) {
+    $src = wp_get_attachment_image_src($cnr_logo_id, 'full');
+    if ($src) { $cnr_audience_logo = esc_url($src[0]); }
+}
+$cnr_pills = array(
+    array('id' => 'cittadinanza', 'label' => 'Cittadinanza', 'icon' => 'it-user', 'items' => array(
+        array('Mostre e musei scientifici', '#'),
+        array('Scienza per i cittadini', '#'),
+    )),
+    array('id' => 'ricercatori', 'label' => 'Ricercatori', 'icon' => 'it-user', 'items' => array(
+        array('Opportunità di ricerca', '#'),
+        array('Infrastrutture', '#'),
+    )),
+    array('id' => 'universita', 'label' => 'Università ed enti di ricerca', 'icon' => 'it-pa', 'items' => array(
+        array('Collaborazioni', '#'),
+        array('Reti scientifiche', '#'),
+    )),
+    array('id' => 'imprese', 'label' => 'Imprese', 'icon' => 'it-pa', 'items' => array(
+        array('Trasferimento tecnologico', '#'),
+        array('Partnership', '#'),
+    )),
+    array('id' => 'scuole', 'label' => 'Scuole', 'icon' => 'it-user', 'items' => array(
+        array('Didattica e laboratori', '#'),
+        array('Percorsi per le scuole', '#'),
+    )),
+    array('id' => 'media', 'label' => 'Media e stampa', 'icon' => 'it-horn', 'items' => array(
+        array('Ufficio stampa', '#'),
+        array('Comunicati', '#'),
+    )),
+    array('id' => 'pa', 'label' => 'PA', 'icon' => 'it-pa', 'items' => array(
+        array('Servizi per la PA', '#'),
+        array('Convenzioni', '#'),
+    )),
+);
+$cnr_dipartimenti = array(
+    array('Scienze biomediche', '/scienze-biomediche'),
+    array('Terra e Ambiente', '/terra-e-ambiente'),
+    array('Fisica e matematica', '/fisica-e-matematica'),
+    array('Bio e agroalimentare', '/bio-e-agroalimentare'),
+    array('Chimica e Tecnologia materiali', '/chimkca-e-tecnologia-materiali'),
+    array('Ingegneria, ICT, energia e trasporti', '/ingegneria-ict-energia-e-trasporti'),
+    array('Scienze umane e patrimonio culturale', '/scienze-umane-e-patrimonio-culturale'),
+);
+?>
+<div class="it-header-audience-wrapper">
+    <div class="container-xxl">
+        <div class="it-header-audience-content">
+            <button class="it-header-audience-label" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#itHeaderAudiencePills"
+                    aria-expanded="false" aria-controls="itHeaderAudiencePills">
+                <span>Esplora come:</span>
+                <svg class="icon" aria-hidden="true">
+                    <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-expand"></use>
+                </svg>
+            </button>
+            <div class="it-header-audience-pills collapse" id="itHeaderAudiencePills">
+                <?php foreach ($cnr_pills as $pill) : ?>
+                    <div class="dropdown">
+                        <button class="btn btn-primary btn-xs btn-icon" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" id="audience-<?php echo esc_attr($pill['id']); ?>">
+                            <svg class="icon icon-xs" aria-hidden="true">
+                                <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#<?php echo esc_attr($pill['icon']); ?>"></use>
+                            </svg>
+                            <span><?php echo esc_html($pill['label']); ?></span>
+                        </button>
+                        <div class="dropdown-menu" aria-labelledby="audience-<?php echo esc_attr($pill['id']); ?>">
+                            <div class="link-list-wrapper">
+                                <ul class="link-list">
+                                    <?php foreach ($pill['items'] as $item) : ?>
+                                        <li>
+                                            <a class="list-item dropdown-item" href="<?php echo esc_url($item[1]); ?>">
+                                                <svg class="icon icon-sm me-2" aria-hidden="true">
+                                                    <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-arrow-right-triangle"></use>
+                                                </svg>
+                                                <span><?php echo esc_html($item[0]); ?></span>
+                                            </a>
+                                        </li>
+                                    <?php endforeach; ?>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+            <div class="it-header-audience-extra">
+                <div class="dropdown">
+                    <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img class="it-header-audience-dept-logo" src="<?php echo $cnr_audience_logo; ?>" alt="" width="48" height="43" aria-hidden="true">
+                        <span>I dipartimenti</span>
+                        <svg class="icon" aria-hidden="true">
+                            <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-expand"></use>
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="row">
+                            <?php for ($col = 0; $col < 4; $col++) : ?>
+                                <div class="col-12 col-md-3">
+                                    <div class="link-list-wrapper">
+                                        <ul class="link-list">
+                                            <?php for ($j = $col * 2; $j < min($col * 2 + 2, count($cnr_dipartimenti)); $j++) : ?>
+                                                <li>
+                                                    <a class="list-item dropdown-item" href="<?php echo esc_url($cnr_dipartimenti[$j][1]); ?>">
+                                                        <svg class="icon icon-sm me-2" aria-hidden="true">
+                                                            <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-arrow-right-triangle"></use>
+                                                        </svg>
+                                                        <span><?php echo esc_html($cnr_dipartimenti[$j][0]); ?></span>
+                                                    </a>
+                                                </li>
+                                            <?php endfor; ?>
+                                        </ul>
+                                    </div>
+                                </div>
+                            <?php endfor; ?>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Fine Audience Bar -->
