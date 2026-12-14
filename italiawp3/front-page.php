@@ -1,4 +1,13 @@
 <?php
+/*
+ * Se la pagina iniziale usa il template "Home CNR", mostra quello.
+ * In WordPress front-page.php ha la precedenza su qualsiasi template pagina:
+ * senza questo ponte il template-home-cnr.php non verrebbe mai renderizzato.
+ */
+if (get_page_template() === 'template-home-cnr.php') {
+    get_template_part('template-home-cnr');
+    exit;
+}
 
 get_header();
 
