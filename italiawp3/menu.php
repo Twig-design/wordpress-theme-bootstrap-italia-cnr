@@ -73,15 +73,11 @@ $italiawp3_search_id = wp_unique_id('italiawp3-search-field-');
               <div class="it-right-zone">
                 <div class="it-search-wrapper">
                   <span class="d-none d-md-block">Cerca</span>
-                  <form class="Form input-group" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">
-                    <label class="visually-hidden" for="<?php echo esc_attr($italiawp3_search_id); ?>">Cerca</label>
-                    <input type="text" class="form-control" id="<?php echo esc_attr($italiawp3_search_id); ?>" value="" name="s" placeholder="Cerca" required>
-                    <button class="btn btn-primary btn-cerca" type="submit" name="submit" aria-label="Cerca nel sito">
-                        <svg class="icon" aria-hidden="true" focusable="false">
-                            <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use>
-                        </svg>
-                    </button>
-                </form>
+                  <a class="search-link rounded-icon" href="#" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Cerca nel sito">
+                    <svg class="icon">
+                      <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use>
+                    </svg>
+                  </a>
                 </div>
               </div>
             </div>
@@ -612,3 +608,28 @@ $italiawp3_search_id = wp_unique_id('italiawp3-search-field-');
     </div>
   </div>
 </header>
+
+
+<!-- Modale di ricerca (aperta dal bottone lente dell'header) -->
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="searchModalLabel">Cerca nel sito</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+      </div>
+      <div class="modal-body">
+        <form class="Form input-group" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">
+          <label class="visually-hidden" for="<?php echo esc_attr($italiawp3_search_id); ?>">Cerca</label>
+          <input type="text" class="form-control" id="<?php echo esc_attr($italiawp3_search_id); ?>" value="" name="s" placeholder="Cerca" required>
+          <button class="btn btn-primary btn-cerca" type="submit" name="submit">
+            <svg class="icon" aria-hidden="true" focusable="false">
+              <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use>
+            </svg>
+            <span>Cerca</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

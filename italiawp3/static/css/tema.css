@@ -3051,3 +3051,8 @@ input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
 .it-header-audience-wrapper .it-header-audience-pills .btn-primary .icon {
     fill: var(--bsi-header-audience-btn-color) !important;
 }
+
+/* Dropdown navbar: solo l'icona SVG, niente doppia freccia ::after */
+.navbar .dropdown-toggle::after {
+    display: none !important;
+}
