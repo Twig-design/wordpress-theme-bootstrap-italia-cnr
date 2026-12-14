@@ -1,0 +1,138 @@
+/**
+ * Sezioni Home CNR — sfondi allineati alla tavola Figma "Desktop/HomePage".
+ * Caricato solo sul template "Home CNR" (template-home-cnr.php).
+ */
+
+.cnr-hero,
+.cnr-section-intro,
+.cnr-section-stats,
+.cnr-section-news,
+.cnr-section-impact,
+.cnr-section-portals,
+.cnr-banner-5x1000 {
+  padding-top: var(--bsi-spacing-l, 32px);
+  padding-bottom: var(--bsi-spacing-l, 32px);
+}
+
+.cnr-section-title {
+  margin-bottom: var(--bsi-spacing-xs, 12px);
+  color: var(--bsi-color-text-primary);
+  font-size: var(--bsi-heading-3-font-size, 28px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cnr-section-subtitle {
+  margin-bottom: var(--bsi-spacing-s, 16px);
+  color: var(--bsi-color-text-inverse);
+  font-size: var(--bsi-heading-4-font-size, 24px);
+  font-weight: 600;
+}
+
+.cnr-section-summary {
+  max-width: 70ch;
+  margin-bottom: var(--bsi-spacing-s, 16px);
+  color: var(--bsi-color-text-secondary);
+  font-size: var(--bsi-body-font-size, 16px);
+  line-height: 1.5;
+}
+
+/* 1. Hero — blu scuro con gradiente */
+.cnr-hero {
+  background: linear-gradient(135deg, #002f5f 0%, #001a33 55%, #000f1f 100%);
+  color: var(--bsi-color-text-inverse);
+}
+
+.cnr-hero-title {
+  margin-bottom: var(--bsi-spacing-s, 16px);
+  color: var(--bsi-color-text-inverse);
+  font-size: var(--bsi-display-font-size, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cnr-hero-summary {
+  margin-bottom: var(--bsi-spacing-s, 16px);
+  color: var(--bsi-color-text-inverse);
+  font-size: var(--bsi-body-font-size, 16px);
+}
+
+.cnr-hero-search {
+  max-width: 36rem;
+  margin-bottom: var(--bsi-spacing-s, 16px);
+  background: var(--bsi-color-background-inverse);
+  border-radius: var(--bsi-radius-smooth, 8px);
+  overflow: hidden;
+}
+
+.cnr-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bsi-spacing-xs, 12px);
+}
+
+/* 2. Intro — bianca */
+.cnr-section-intro {
+  background: var(--bsi-color-background-inverse);
+}
+
+/* 3. Contatori — bianca */
+.cnr-section-stats {
+  background: var(--bsi-color-background-inverse);
+}
+
+/* 4. News — blu primario */
+.cnr-section-news {
+  background: #002f5f;
+  color: var(--bsi-color-text-inverse);
+}
+
+.cnr-section-news .cnr-section-title,
+.cnr-section-news .cnr-section-summary {
+  color: var(--bsi-color-text-inverse);
+}
+
+/* 5. Impatto — gradiente con grafica a destra */
+.cnr-section-impact {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0059b3 0%, #002e5f 55%, #000f1f 100%);
+  color: var(--bsi-color-text-inverse);
+}
+
+.cnr-section-impact .cnr-section-title,
+.cnr-section-impact .cnr-section-summary {
+  color: var(--bsi-color-text-inverse);
+}
+
+/* 6. Portali — blu primario */
+.cnr-section-portals {
+  background: #002f5f;
+  color: var(--bsi-color-text-inverse);
+}
+
+.cnr-section-portals .cnr-section-title,
+.cnr-section-portals .cnr-section-summary {
+  color: var(--bsi-color-text-inverse);
+}
+
+/* 7. Banner 5x1000 — gradiente */
+.cnr-banner-5x1000 {
+  background: linear-gradient(90deg, #002f5f 0%, #000f1f 100%);
+  color: var(--bsi-color-text-inverse);
+}
+
+.cnr-banner-5x1000 .cnr-section-title,
+.cnr-banner-5x1000 .cnr-section-summary {
+  color: var(--bsi-color-text-inverse);
+}
+
+@media (max-width: 767.98px) {
+  .cnr-hero-title {
+    font-size: var(--bsi-heading-1-font-size, 40px);
+  }
+
+  .cnr-hero-ctas .btn {
+    width: 100%;
+  }
+}
