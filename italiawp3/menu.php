@@ -5,8 +5,6 @@
  * Adattamenti: percorsi asset del tema, logo CNR in static/img/logo-cnr.svg,
  * form di ricerca funzionante (input-group).
  */
-?>
-
 $italiawp3_search_id = wp_unique_id('italiawp3-search-field-');
 ?>
 
