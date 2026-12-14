@@ -765,11 +765,8 @@ label {
     color: {$on_color_80} !important;
 }
 
-input[type=\"date\"], input[type=\"datetime-local\"], input[type=\"email\"],
-input[type=\"number\"], input[type=\"password\"], input[type=\"search\"],
-input[type=\"tel\"], input[type=\"text\"], input[type=\"time\"], input[type=\"url\"], textarea {
-    border-color: {$color_80} !important;
-}
+/* Rimosso override border-color degli input dal customizer: derivandolo dal primario
+   scuro (#002F5F) diventava quasi nero. Il bordo degli input segue il design system. */
 
 #mainheader .preheader .accedi {
     border-color: transparent;
