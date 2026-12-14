@@ -49,17 +49,21 @@
 
                         <div class="col-lg-3 col-sm-6 pb-3">
                             <h4>Menu</h4>
-                            <div class="link-list-wrapper">
-                                <ul class="footer-list link-list clearfix">
-                                    <li><a class="list-item" href="#">Il CNR</a></li>
-                                    <li><a class="list-item" href="#">La ricerca CNR</a></li>
-                                    <li><a class="list-item" href="#">Divulgare e diffondere</a></li>
-                                    <li><a class="list-item" href="#">Sostenere e valorizzare</a></li>
-                                    <li><a class="list-item" href="#">Collaborare</a></li>
-                                    <li><a class="list-item" href="#">News</a></li>
-                                    <li><a class="list-item" href="#">Eventi</a></li>
-                                </ul>
-                            </div>
+                            <?php if (is_active_sidebar('footer-colonne')) : ?>
+                                <?php dynamic_sidebar('footer-colonne'); ?>
+                            <?php else : ?>
+                                <div class="link-list-wrapper">
+                                    <ul class="footer-list link-list clearfix">
+                                        <li><a class="list-item" href="#">Il CNR</a></li>
+                                        <li><a class="list-item" href="#">La ricerca CNR</a></li>
+                                        <li><a class="list-item" href="#">Divulgare e diffondere</a></li>
+                                        <li><a class="list-item" href="#">Sostenere e valorizzare</a></li>
+                                        <li><a class="list-item" href="#">Collaborare</a></li>
+                                        <li><a class="list-item" href="#">News</a></li>
+                                        <li><a class="list-item" href="#">Eventi</a></li>
+                                    </ul>
+                                </div>
+                            <?php endif; ?>
                         </div>
 
                         <div class="col-lg-3 col-sm-6 pb-3">
@@ -129,10 +133,43 @@
             <div class="container">
                 <ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
                     <li class="list-inline-item"><a href="#">Media policy</a></li>
-                    <li class="list-inline-item"><a href="#">Note Legali</a></li>
-                    <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+                    <li class="list-inline-item">
+                        <a href="<?php echo get_option('dettagli-id-notelegali') != '' ? esc_url(get_permalink(get_option('dettagli-id-notelegali'))) : '#'; ?>" data-element="legal-notes-link" title="<?php echo __('Legal notices', 'italiawp3'); ?>">
+                            Note Legali
+                        </a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a href="<?php echo get_option('dettagli-id-privacy') != '' ? esc_url(get_permalink(get_option('dettagli-id-privacy'))) : '#'; ?>" data-element="privacy-policy-link" title="<?php echo __('Privacy policy', 'italiawp3'); ?>">
+                            Privacy Policy
+                        </a>
+                    </li>
+                    <?php if (get_option('dettagli-id-cookie') != '') : ?>
+                        <li class="list-inline-item">
+                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-cookie'))); ?>" data-element="cookie-policy-link" title="<?php echo __('Cookie policy', 'italiawp3'); ?>">
+                                <?php echo __('Cookie policy', 'italiawp3'); ?>
+                            </a>
+                        </li>
+                    <?php endif; ?>
+                    <?php if (get_option('dettagli-id-contatti') != '') : ?>
+                        <li class="list-inline-item">
+                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-contatti'))); ?>" data-element="contacts-link" title="<?php echo __('Contacts', 'italiawp3'); ?>">
+                                <?php echo __('Contacts', 'italiawp3'); ?>
+                            </a>
+                        </li>
+                    <?php endif; ?>
                     <li class="list-inline-item"><a href="#">Mappa del sito</a></li>
-                    <li class="list-inline-item"><a href="#">Dichiarazione Accessibilità</a></li>
+                    <li class="list-inline-item">
+                        <?php if (get_option('dettagli-link-accessibilita') != '') : ?>
+                            <a target="_blank" rel="noopener noreferrer" href="<?php echo esc_url(get_option('dettagli-link-accessibilita')); ?>" data-element="accessibility-link" title="<?php echo __('Accessibility', 'italiawp3'); ?>">
+                                Dichiarazione Accessibilità
+                            </a>
+                        <?php else : ?>
+                            <a href="#">Dichiarazione Accessibilità</a>
+                        <?php endif; ?>
+                    </li>
+                    <?php if (is_active_sidebar('credits')) : ?>
+                        <li class="list-inline-item"><?php dynamic_sidebar('credits'); ?></li>
+                    <?php endif; ?>
                 </ul>
             </div>
         </div>
