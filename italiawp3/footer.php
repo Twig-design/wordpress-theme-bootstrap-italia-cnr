@@ -1,27 +1,10 @@
 <?php
 /*
- * Footer del tema — allineato all'esempio completo della documentazione
- * ("Componenti > Footer > Completo").
+ * Footer del tema — replicato dal footer di www3.cnr.it (tema CNR).
  *
- * Struttura: brand (logo + titolo), sezione a 4 colonne (Contatti, Menu widget,
- * Dipartimenti, Seguici su) e fascia inferiore small-prints con i link legali.
+ * Link esterni (PEC e social) mantenuti reali; link interni a "#"
+ * finché le pagine non saranno create/sostituite nel sito.
  */
-$footer_logo = get_stylesheet_directory_uri() . '/images/stemma-default.png';
-$footer_logo_id = get_theme_mod('custom_logo');
-if (has_custom_logo()) {
-    $src = wp_get_attachment_image_src($footer_logo_id, 'full');
-    if ($src) { $footer_logo = esc_url($src[0]); }
-}
-
-$footer_dipartimenti = array(
-    array('Scienze biomediche', '/scienze-biomediche'),
-    array('Terra e Ambiente', '/terra-e-ambiente'),
-    array('Fisica e matematica', '/fisica-e-matematica'),
-    array('Bio e agroalimentare', '/bio-e-agroalimentare'),
-    array('Chimica e Tecnologia materiali', '/chimkca-e-tecnologia-materiali'),
-    array('Ingegneria, ICT, energia e trasporti', '/ingegneria-ict-energia-e-trasporti'),
-    array('Scienze umane e patrimonio culturale', '/scienze-umane-e-patrimonio-culturale'),
-);
 ?>
 
     </main>
@@ -29,77 +12,114 @@ $footer_dipartimenti = array(
     <footer class="it-footer" id="footer">
         <div class="it-footer-main">
             <div class="container">
+
                 <section class="pb-4">
                     <div class="row clearfix">
                         <div class="col-sm-12">
                             <div class="it-brand-wrapper">
-                                <a href="<?php echo esc_url(home_url('/')); ?>" title="<?php bloginfo('name'); ?>">
-                                    <img class="it-brand-logo" src="<?php echo $footer_logo; ?>" alt="<?php bloginfo('name'); ?>">
-                                    <div class="it-brand-text d-none d-md-block">
-                                        <div class="it-brand-title"><?php bloginfo('name'); ?></div>
-                                    </div>
+                                <a href="<?php echo esc_url(home_url('/')); ?>" data-focus-mouse="false">
+                                    <img class="it-brand-logo" src="<?php echo esc_url(get_template_directory_uri()); ?>/static/img/logo-cnr.svg" alt="CNR - Centro Nazionale delle Ricerche" width="200" height="46" loading="lazy">
                                 </a>
                             </div>
                         </div>
                     </div>
                 </section>
-                <section class="pt-4 border-white border-top">
+
+                <section class="pt-2">
                     <div class="row">
-                        <div class="col-lg-3 col-md-6 pb-3">
-                            <h4><?php echo __('Contacts', 'italiawp3'); ?></h4>
-                            <p class="mb-3">
-                                <?php bloginfo('name'); ?><br>
-                                <?php echo esc_html(get_option('dettagli-indirizzo')); ?><br>
-                                <?php echo esc_html(get_option('dettagli-cap')); ?> <?php echo esc_html(get_option('dettagli-citta')); ?><br>
-                                <?php if (get_option('dettagli-cfpiva') != '') { ?>
-                                    <?php echo esc_html(get_option('dettagli-cfpiva')); ?><br>
-                                <?php } ?>
-                                <?php if (get_option('dettagli-telefono') != '') { ?>
-                                    <?php echo __('Phone', 'italiawp3'); ?>:
-                                    <a href="tel:+39<?php echo esc_attr(get_option('dettagli-telefono')); ?>">
-                                        (+39) <?php echo esc_html(get_option('dettagli-telefono')); ?>
-                                    </a><br>
-                                <?php } ?>
+
+                        <div class="col-lg-3 col-sm-6 pb-3">
+                            <h4>Contatti</h4>
+                            <p>
+                                Consiglio Nazionale delle Ricerche<br>
+                                Piazzale Aldo Moro, 7 - 00185 Roma, Italia<br>
+                                Codice Fiscale 80054330586<br>
+                                Partita IVA 02118311006
                             </p>
-                            <?php if (get_option('dettagli-pec') != '') { ?>
-                                <p class="mb-0">
-                                    <?php echo __('PEC', 'italiawp3'); ?><br>
-                                    <a href="mailto:<?php echo esc_attr(get_option('dettagli-pec')); ?>">
-                                        <?php echo esc_html(get_option('dettagli-pec')); ?>
-                                    </a>
-                                </p>
-                            <?php } ?>
-                            <?php if (get_option('dettagli-email') != '') { ?>
-                                <p class="mb-0 mt-2">
-                                    <a href="mailto:<?php echo esc_attr(get_option('dettagli-email')); ?>">
-                                        <?php echo esc_html(get_option('dettagli-email')); ?>
-                                    </a>
-                                </p>
-                            <?php } ?>
-                        </div>
-
-                        <div class="col-lg-3 col-md-6 pb-3">
-                            <h4><?php echo __('Menu', 'italiawp3'); ?></h4>
-                            <?php if (is_active_sidebar('footer-colonne')) { dynamic_sidebar('footer-colonne'); } ?>
-                        </div>
-
-                        <div class="col-lg-3 col-md-6 pb-3">
-                            <h4><?php echo __('Dipartimenti', 'italiawp3'); ?></h4>
                             <div class="link-list-wrapper">
                                 <ul class="footer-list link-list clearfix">
-                                    <?php foreach ($footer_dipartimenti as $dep) : ?>
-                                        <li><a class="list-item" href="<?php echo esc_url($dep[1]); ?>"><?php echo esc_html($dep[0]); ?></a></li>
-                                    <?php endforeach; ?>
+                                    <li>
+                                        Indirizzo Posta Elettronica Certificata<br>
+                                        (PEC) istituzionale<br>
+                                        <a href="mailto:protocollo-ammcen@pec.cnr.it">protocollo-ammcen@pec.cnr.it</a>
+                                    </li>
                                 </ul>
                             </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-6 pb-3">
-                            <h4><?php echo __('Seguici su', 'italiawp3'); ?></h4>
-                            <?php get_template_part('template-parts/social-links', null, array(
-                                'ul_class' => 'list-inline text-left social mb-3',
-                            )); ?>
+                        <div class="col-lg-3 col-sm-6 pb-3">
+                            <h4>Menu</h4>
+                            <div class="link-list-wrapper">
+                                <ul class="footer-list link-list clearfix">
+                                    <li><a class="list-item" href="#">Il CNR</a></li>
+                                    <li><a class="list-item" href="#">La ricerca CNR</a></li>
+                                    <li><a class="list-item" href="#">Divulgare e diffondere</a></li>
+                                    <li><a class="list-item" href="#">Sostenere e valorizzare</a></li>
+                                    <li><a class="list-item" href="#">Collaborare</a></li>
+                                    <li><a class="list-item" href="#">News</a></li>
+                                    <li><a class="list-item" href="#">Eventi</a></li>
+                                </ul>
+                            </div>
                         </div>
+
+                        <div class="col-lg-3 col-sm-6 pb-3">
+                            <h4>Dipartimenti</h4>
+                            <div class="link-list-wrapper">
+                                <ul class="footer-list link-list clearfix">
+                                    <li><a class="list-item" href="#">Scienze biomediche</a></li>
+                                    <li><a class="list-item" href="#">Terra e Ambiente</a></li>
+                                    <li><a class="list-item" href="#">Fisica e matematica</a></li>
+                                    <li><a class="list-item" href="#">Bio e agroalimentare</a></li>
+                                    <li><a class="list-item" href="#">Chimica e Tecnologia materiali</a></li>
+                                    <li><a class="list-item" href="#">Ingegneria, ICT, energia e trasporti</a></li>
+                                    <li><a class="list-item" href="#">Scienze umane e patrimonio culturale</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-sm-6 pb-3">
+                            <h4>Social Link</h4>
+                            <ul class="list-inline text-left social mb-0">
+                                <li class="list-inline-item">
+                                    <a class="p-2 text-white" href="https://www.facebook.com/CNRsocialFB/" target="_blank" rel="noopener" title="CNR su Facebook">
+                                        <svg class="icon icon-sm icon-inverse align-top" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-facebook"></use></svg>
+                                        <span class="visually-hidden">CNR su Facebook (link esterno)</span>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a class="p-2 text-white" href="https://www.instagram.com/cnrsocial/?hl=it" target="_blank" rel="noopener" title="CNR su Instagram">
+                                        <svg class="icon icon-sm icon-inverse align-top" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-instagram"></use></svg>
+                                        <span class="visually-hidden">CNR su Instagram (link esterno)</span>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a class="p-2 text-white" href="https://x.com/CNRsocial_" target="_blank" rel="noopener" title="CNR su X">
+                                        <svg class="icon icon-sm icon-inverse align-top" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-twitter"></use></svg>
+                                        <span class="visually-hidden">CNR su X (link esterno)</span>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a class="p-2 text-white" href="https://whatsapp.com/channel/0029Vb72Jod7YScvl7odof3Y" target="_blank" rel="noopener" title="Contatta il CNR su WhatsApp">
+                                        <svg class="icon icon-sm icon-inverse align-top" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-whatsapp"></use></svg>
+                                        <span class="visually-hidden">Contatta il CNR su WhatsApp (link esterno)</span>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a class="p-2 text-white" href="https://it.linkedin.com/company/consiglio-nazionale-delle-ricerche" target="_blank" rel="noopener" title="CNR su LinkedIn">
+                                        <svg class="icon icon-sm icon-inverse align-top" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-linkedin"></use></svg>
+                                        <span class="visually-hidden">CNR su LinkedIn (link esterno)</span>
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <div class="link-list-wrapper mt-3 pt-2 border-top border-light small">
+                                <ul class="footer-list link-list clearfix">
+                                    <li><a class="list-item" href="#">Social Media Policy</a></li>
+                                    <li><a class="list-item" href="#">Devolvi il 5x1000 al Cnr</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
                     </div>
                 </section>
             </div>
@@ -108,44 +128,11 @@ $footer_dipartimenti = array(
         <div class="it-footer-small-prints clearfix">
             <div class="container">
                 <ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
-                    <?php if (get_option('dettagli-id-notelegali') != '') : ?>
-                        <li class="list-inline-item">
-                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-notelegali'))); ?>" data-element="legal-notes-link" title="<?php echo __('Legal notices', 'italiawp3'); ?>">
-                                <?php echo __('Legal notices', 'italiawp3'); ?>
-                            </a>
-                        </li>
-                    <?php endif; ?>
-                    <?php if (get_option('dettagli-id-privacy') != '') : ?>
-                        <li class="list-inline-item">
-                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-privacy'))); ?>" data-element="privacy-policy-link" title="<?php echo __('Privacy policy', 'italiawp3'); ?>">
-                                <?php echo __('Privacy policy', 'italiawp3'); ?>
-                            </a>
-                        </li>
-                    <?php endif; ?>
-                    <?php if (get_option('dettagli-id-cookie') != '') : ?>
-                        <li class="list-inline-item">
-                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-cookie'))); ?>" data-element="cookie-policy-link" title="<?php echo __('Cookie policy', 'italiawp3'); ?>">
-                                <?php echo __('Cookie policy', 'italiawp3'); ?>
-                            </a>
-                        </li>
-                    <?php endif; ?>
-                    <?php if (get_option('dettagli-id-contatti') != '') : ?>
-                        <li class="list-inline-item">
-                            <a href="<?php echo esc_url(get_permalink(get_option('dettagli-id-contatti'))); ?>" data-element="contacts-link" title="<?php echo __('Contacts', 'italiawp3'); ?>">
-                                <?php echo __('Contacts', 'italiawp3'); ?>
-                            </a>
-                        </li>
-                    <?php endif; ?>
-                    <?php if (get_option('dettagli-link-accessibilita') != '') : ?>
-                        <li class="list-inline-item">
-                            <a target="_blank" rel="noopener noreferrer" href="<?php echo esc_url(get_option('dettagli-link-accessibilita')); ?>" data-element="accessibility-link" title="<?php echo __('Accessibility', 'italiawp3'); ?>">
-                                <?php echo __('Accessibility', 'italiawp3'); ?>
-                            </a>
-                        </li>
-                    <?php endif; ?>
-                    <?php if (is_active_sidebar('credits')) : ?>
-                        <li class="list-inline-item"><?php dynamic_sidebar('credits'); ?></li>
-                    <?php endif; ?>
+                    <li class="list-inline-item"><a href="#">Media policy</a></li>
+                    <li class="list-inline-item"><a href="#">Note Legali</a></li>
+                    <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+                    <li class="list-inline-item"><a href="#">Mappa del sito</a></li>
+                    <li class="list-inline-item"><a href="#">Dichiarazione Accessibilità</a></li>
                 </ul>
             </div>
         </div>
