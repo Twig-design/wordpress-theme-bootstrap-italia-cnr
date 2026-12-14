@@ -17,7 +17,7 @@
             <div class="container">
                 <section>
                     <div class="row">
-                        <div class="col-12 it-footer-brand">
+                        <div class="col-12 it-footer-brand it-brand-wrapper">
                             <a href="<?php echo esc_url(home_url('/')); ?>" title="<?php bloginfo('name'); ?>">
                                 <?php
                                 $custom_logo_id = get_theme_mod('custom_logo');
