@@ -3052,7 +3052,7 @@ input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
     fill: var(--bsi-header-audience-btn-color) !important;
 }
 
-/* Dropdown navbar: solo l'icona SVG, niente doppia freccia ::after */
-.navbar .dropdown-toggle::after {
+/* Dropdown header (slim, navbar, audience): solo icona SVG, niente doppia freccia ::after */
+.it-header-wrapper .dropdown-toggle::after {
     display: none !important;
 }
