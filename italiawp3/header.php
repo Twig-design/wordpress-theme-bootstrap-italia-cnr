@@ -55,15 +55,13 @@
                 <a href="#main_container"><?php echo __('Go to content','italiawp3'); ?></a>
             </li>
             <li>
-                <a href="#site-navigation"><?php echo __('Go to the navigation menu','italiawp3'); ?></a>
+                <a href="#navC1"><?php echo __('Go to the navigation menu','italiawp3'); ?></a>
             </li>
             <li><a href="#footer"><?php echo __('Go to the footer','italiawp3'); ?></a></li>
         </ul>
     </div>
 
-    <header class="it-header-wrapper" data-element="header">
     <?php get_template_part('menu'); ?>
-    </header>
 
     <?php // tabindex="-1": senza, in diversi browser lo skiplink sposta la vista ma non il focus. ?>
     <main id="main_container" tabindex="-1">
