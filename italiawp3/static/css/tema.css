@@ -3033,3 +3033,21 @@ input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
         scroll-behavior: auto !important;
     }
 }
+
+/* Audience bar: pillole bianche come da design system CNR (non coperte dal customizer) */
+.it-header-audience-wrapper .it-header-audience-pills .btn-primary,
+.it-header-audience-wrapper .it-header-audience-pills a.btn-primary {
+    background-color: var(--bsi-color-background-inverse) !important;
+    color: var(--bsi-header-audience-btn-color) !important;
+}
+
+.it-header-audience-wrapper .it-header-audience-pills .btn-primary:hover,
+.it-header-audience-wrapper .it-header-audience-pills .btn-primary:focus,
+.it-header-audience-wrapper .it-header-audience-pills .btn-primary[aria-expanded='true'] {
+    background-color: var(--bsi-color-background-primary-lighter) !important;
+    color: var(--bsi-header-audience-btn-color) !important;
+}
+
+.it-header-audience-wrapper .it-header-audience-pills .btn-primary .icon {
+    fill: var(--bsi-header-audience-btn-color) !important;
+}

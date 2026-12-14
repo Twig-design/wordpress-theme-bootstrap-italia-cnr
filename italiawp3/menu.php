@@ -518,7 +518,7 @@ $italiawp3_search_id = wp_unique_id('italiawp3-search-field-');
         <div class="it-header-audience-extra">
           <div class="dropdown">
             <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <img class="it-header-audience-dept-logo" src="<?php echo esc_url(get_template_directory_uri()); ?>/static/img/logo-cnr.svg" alt="" width="48" height="43" aria-hidden="true">
+              <img class="it-header-audience-dept-logo" src="<?php echo esc_url(get_template_directory_uri()); ?>/static/img/cnr_logo.png" alt="" width="48" height="43" aria-hidden="true">
               <span>I dipartimenti</span>
               <svg class="icon" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-expand"></use></svg>
             </a>
