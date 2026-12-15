@@ -72,11 +72,6 @@ if (!function_exists('italiawp3_theme_style')) :
         // Il CSS della mappa e' autoconsistente e non viene sovrascritto dal tema,
         // quindi puo' essere accodato a richiesta senza alterare la cascata.
         wp_register_style('italiawp3-leaflet', get_template_directory_uri() . '/static/css/leaflet.css', array());
-
-        // Sezioni Home CNR: solo sul template dedicato "Home CNR".
-        if (is_page_template('template-home-cnr.php')) {
-            wp_enqueue_style('italiawp3-cnr-sections', get_template_directory_uri() . '/static/css/cnr-sections.css', array('italiawp3-tema'), italiawp3_BOOTSTRAP_ITALIA_VERSION);
-        }
     }
 
 endif;
