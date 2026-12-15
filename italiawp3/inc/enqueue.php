@@ -63,6 +63,8 @@ if (!function_exists('italiawp3_theme_style')) :
         wp_enqueue_style('italiawp3-sezioni', get_template_directory_uri() . '/static/css/sezioni.css', array());
         wp_enqueue_style('italiawp3-interne', get_template_directory_uri() . '/static/css/interne.css', array());
         wp_enqueue_style('italiawp3-tema', get_template_directory_uri() . '/static/css/tema.css', array());
+        // CSS custom per le pagine (vuoto, pronto per regole personalizzate): caricato per ultimo.
+        wp_enqueue_style('italiawp3-custom', get_template_directory_uri() . '/static/css/custom.css', array('italiawp3-tema'), italiawp3_BOOTSTRAP_ITALIA_VERSION);
 
         // vandors style
         wp_enqueue_style('italiawp3-magnific-popup/magnific-popup', get_template_directory_uri() . '/inc/magnific-popup/magnific-popup.css', array());
