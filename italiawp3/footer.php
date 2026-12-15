@@ -179,16 +179,15 @@
 
 <?php
 /*
- * Torna all'inizio pagina. Resta fuori dall'ordine di tabulazione finche' e'
- * nascosto: #topcontrol e' visibility:hidden fino alla classe .visualizza (tema.css).
+ * Torna all'inizio pagina — componente nativo della libreria (.back-to-top +
+ * data-bs-toggle="backtotop"): la libreria gestisce comparsa allo scroll e click.
  */
 ?>
-<button type="button" id="topcontrol" class="topcontrol">
-  <svg class="icon" aria-hidden="true" focusable="false">
-    <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-collapse"></use>
+<a href="#page_top" aria-label="Torna su" data-bs-toggle="backtotop" class="back-to-top">
+  <svg class="icon icon-inverse" aria-hidden="true" focusable="false">
+    <use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-arrow-up"></use>
   </svg>
-  <span class="visually-hidden"><?php echo __('Go up', 'italiawp3'); ?></span>
-</button>
+</a>
 
 <?php wp_footer(); ?>
 

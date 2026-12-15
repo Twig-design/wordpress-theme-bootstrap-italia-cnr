@@ -1829,42 +1829,6 @@ img.spidback {
     margin-bottom: 0;
 }
 
-#topcontrol {
-    position: fixed;
-    right: 30px;
-    bottom: 30px;
-    width: 40px;
-    height: 40px;
-    cursor: pointer;
-    /* Da <div> a <button> (footer.php): azzera bordo e resa nativa del controllo.
-       Lo sfondo continua ad arrivare da .u-background-80 (inc/style.php), che e'
-       !important e quindi vince sul buttonface predefinito. */
-    border: 0;
-    -webkit-appearance: none;
-    appearance: none;
-    visibility: hidden;
-    opacity: 1;
-    text-align: center;
-    padding: 0;
-    -webkit-transition: visibility 0s 1s,opacity 1s linear;
-    -o-transition: visibility 0s 1s,opacity 1s linear;
-    transition: visibility 0s 1s,opacity 1s linear;
-}
-
-#topcontrol.visualizza {
-    visibility: visible;
-    opacity: 1;
-    -webkit-transition: opacity 1s linear;
-    -o-transition: opacity 1s linear;
-    transition: opacity 1s linear;
-}
-
-#topcontrol svg.icon {
-    width: 40px;
-    height: 40px;
-    fill: #fff;
-}
-
 /* PARTI COMUNI HOME E PAGINE INTERNE */
 
 /* Il peso e' dichiarato qui e non lasciato alla regola titoli di bi1-compat.css: cosi'
