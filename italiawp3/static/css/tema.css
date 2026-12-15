@@ -3056,3 +3056,45 @@ input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
 .it-header-wrapper .dropdown-toggle::after {
     display: none !important;
 }
+
+/* Su sfondo scuro (.bg-dark) i bottoni primary diventano bianchi con testo blu,
+   nonostante l'override !important del customizer (style.php). */
+.bg-dark .btn-primary,
+.bg-dark a.btn-primary {
+    --bsi-btn-text-color: var(--bsi-color-text-primary);
+    --bsi-btn-background: var(--bsi-color-background-inverse);
+    background-color: var(--bsi-color-background-inverse) !important;
+    border-color: var(--bsi-color-background-inverse) !important;
+    color: var(--bsi-color-text-primary) !important;
+}
+
+.bg-dark .btn-primary:hover,
+.bg-dark .btn-primary:focus,
+.bg-dark a.btn-primary:hover,
+.bg-dark a.btn-primary:focus {
+    background-color: color-mix(in srgb, var(--bsi-color-background-inverse) 85%, black) !important;
+    border-color: color-mix(in srgb, var(--bsi-color-background-inverse) 85%, black) !important;
+    color: var(--bsi-color-text-primary) !important;
+}
+
+.bg-dark .btn-primary:active,
+.bg-dark a.btn-primary:active {
+    background-color: color-mix(in srgb, var(--bsi-color-background-inverse) 80%, black) !important;
+    border-color: color-mix(in srgb, var(--bsi-color-background-inverse) 80%, black) !important;
+    color: var(--bsi-color-text-primary) !important;
+}
+
+.bg-dark .btn-primary:disabled,
+.bg-dark .btn-primary.disabled {
+    background-color: var(--bsi-color-btn-disabled) !important;
+    border-color: var(--bsi-color-btn-disabled) !important;
+    color: var(--bsi-color-btn-disabled-text) !important;
+}
+
+.bg-dark .btn-outline-primary,
+.bg-dark a.btn-outline-primary {
+    --bsi-btn-outline-border-color: var(--bsi-color-border-inverse);
+    --bsi-btn-text-color: var(--bsi-color-text-inverse);
+    border-color: var(--bsi-color-border-inverse) !important;
+    color: var(--bsi-color-text-inverse) !important;
+}

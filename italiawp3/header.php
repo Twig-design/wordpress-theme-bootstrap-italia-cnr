@@ -65,5 +65,4 @@
 
     <?php // tabindex="-1": senza, in diversi browser lo skiplink sposta la vista ma non il focus. ?>
     <main id="main_container" tabindex="-1">
-        
-    <?php if(!is_attachment()) italiawp3_create_breadcrumbs(); ?>
+    <?php // Breadcrumb (#briciole) rimossa come richiesto. ?>
