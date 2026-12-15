@@ -25,6 +25,8 @@
 .bg-rosso {background-color: #DB001B !important;}
 .bg-petrolio {background-color: #455A64 !important;}
 
+.cnr-hero {background: linear-gradient(99.28deg, #002F5F 49.98%, #000F1F 73.53%);}
+
 .mt0 {margin-top: 0px !important;}
 .mb0 {margin-bottom: 0px !important;}
 .ml0 {margin-left: 0px !important;}
@@ -118,7 +120,6 @@ a {color: var(--iwp-primario-testo, #003882);}
 }
 
 body {
-    color: #555;
     background-color: #fff;
     -webkit-transition: all .3s ease 0s;
     -o-transition: all .3s ease 0s;
