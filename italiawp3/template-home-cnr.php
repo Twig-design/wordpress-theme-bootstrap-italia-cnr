@@ -260,7 +260,7 @@ if (empty($cnr_cards)) {
 </section>
 
 <!-- 7. Banner 5x1000 -->
-<section class="cnr-banner-5x1000" aria-labelledby="cnr-5x1000-title">
+<section class="cnr-banner-5x1000 pb-5" aria-labelledby="cnr-5x1000-title">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10">

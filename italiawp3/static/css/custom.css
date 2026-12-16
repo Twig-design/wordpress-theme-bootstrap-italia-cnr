@@ -50,6 +50,11 @@
 .cnr-carousel-compact .it-card-inline .it-card-image-wrapper{flex:0 0 42%;}
 .cnr-carousel-compact .it-card-inline .it-card-inline-content{padding:var(--bsi-spacing-s);}
 .cnr-errore-codice{font-size:8rem;line-height:1;letter-spacing:-0.03em;}
+/* Sposta il padding-top del footer dentro il blocco blu, evitando la fascia bianca */
+#footer.it-footer{padding-top:0;}
+#footer .it-footer-main{padding-top:48px;}
+.cnr-card-orizzontale.text-center>.btn{align-self:center;}
+
 
 
 
