@@ -71,7 +71,7 @@ $cnr_categorie = array('Società', 'Salute', 'Cultura', 'Ambiente', 'Innovazione
 <div class="container-xxl pt-4">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li>
+      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
       <li class="breadcrumb-item active" aria-current="page">News</li>
     </ol>
   </nav>

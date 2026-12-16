@@ -37,3 +37,6 @@
 .cnr-article-body h2,.cnr-article-body h3{margin-top:var(--bsi-spacing-lg);margin-bottom:var(--bsi-spacing-sm);}
 @media(max-width:767px){.cnr-card-orizzontale .tr-img{margin-top:24px;position:static;width:100%;max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;}}
 @media(max-width:575px){.cnr-card-orizzontale{padding:24px;}}
+.cnr-dip-logo{font-size:4.5rem;font-weight:700;line-height:1;color:var(--bsi-primary);letter-spacing:-0.02em;}
+.cnr-dip-subtitle,.cnr-dip-name{color:#5B3FA8;line-height:1.2;}
+

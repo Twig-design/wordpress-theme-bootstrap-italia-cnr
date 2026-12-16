@@ -28,7 +28,7 @@ get_header();
 <div class="container-xxl pt-4">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li>
+      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
       <li class="breadcrumb-item active" aria-current="page">Valorizzare la Ricerca</li>
     </ol>
   </nav>
@@ -66,12 +66,17 @@ get_header();
       </div>
     </div>
     <div class="row hp-cards justify-content-center">
-      <?php foreach (array('131.000' => 'Progetti conclusi', '24.678' => 'Sottotitolo', '24.678' => 'Sottotitolo', '87.906' => 'Sottotitolo') as $num => $label) : ?>
+      <?php foreach (array(
+        array('num' => '131.000', 'label' => 'Progetti conclusi'),
+        array('num' => '24.678', 'label' => 'Sottotitolo'),
+        array('num' => '24.678', 'label' => 'Sottotitolo'),
+        array('num' => '87.906', 'label' => 'Sottotitolo'),
+      ) as $contatore) : ?>
         <div class="col-12 col-md-6 col-lg-3 mb-3">
           <article class="it-card it-card-banner rounded shadow-sm">
             <div class="it-card-inline-content">
-              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($num); ?></h3>
-              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($label); ?></p></div>
+              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
+              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
             </div>
           </article>
         </div>
@@ -108,12 +113,17 @@ get_header();
       </div>
     </div>
     <div class="row justify-content-center">
-      <?php foreach (array('30' => 'spin-off', '50' => 'startup', '00' => 'Sottotitolo', '00' => 'Sottotitolo') as $num => $label) : ?>
+      <?php foreach (array(
+        array('num' => '30', 'label' => 'spin-off'),
+        array('num' => '50', 'label' => 'startup'),
+        array('num' => '00', 'label' => 'Sottotitolo'),
+        array('num' => '00', 'label' => 'Sottotitolo'),
+      ) as $contatore) : ?>
         <div class="col-12 col-md-6 col-lg-3 mb-3">
           <article class="it-card it-card-banner rounded shadow-sm">
             <div class="it-card-inline-content">
-              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($num); ?></h3>
-              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($label); ?></p></div>
+              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
+              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
             </div>
           </article>
         </div>

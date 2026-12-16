@@ -52,9 +52,9 @@ if (empty($cnr_correlate)) {
   <div class="container">
     <nav aria-label="breadcrumb" class="mb-4">
       <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li>
-        <li class="breadcrumb-item"><a href="#">Comunicare la ricerca</a></li>
-        <li class="breadcrumb-item"><a href="#">News</a></li>
+        <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
+        <li class="breadcrumb-item"><a href="#">Comunicare la ricerca</a><span class="separator" aria-hidden="true">/</span></li>
+        <li class="breadcrumb-item"><a href="#">News</a><span class="separator" aria-hidden="true">/</span></li>
         <li class="breadcrumb-item active" aria-current="page">Titolo della news</li>
       </ol>
     </nav>

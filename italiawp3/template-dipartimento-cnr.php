@@ -4,13 +4,12 @@
  * Template Post Type: page
  *
  * Pagina Dipartimento — tavola Figma "Scienze Bio-Mediche" (CNR.UXD.026).
- * Hero viola, breadcrumb, presentazione con logo CNR, carosello progetti con overlap,
+ * Hero viola, breadcrumb, presentazione con titolo CNR, carosello progetti con overlap,
  * card "Accordi e partnership" e carosello eventi su fondo chiaro.
  */
 
 get_header();
 
-$cnr_logo = get_stylesheet_directory_uri() . '/static/img/logo-cnr.svg';
 $cnr_cards = array();
 for ($i = 0; $i < 6; $i++) {
   $cnr_cards[] = array(
@@ -46,7 +45,7 @@ for ($i = 0; $i < 6; $i++) {
 <div class="container-xxl pt-4">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li>
+      <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
       <li class="breadcrumb-item active" aria-current="page">Scienze biomediche</li>
     </ol>
   </nav>
@@ -55,11 +54,11 @@ for ($i = 0; $i < 6; $i++) {
 <!-- Presentazione -->
 <section class="pt-4 pb-5">
   <div class="container text-center">
-    <div class="d-flex justify-content-center align-items-center gap-3 mb-4">
-      <img src="<?php echo esc_url($cnr_logo); ?>" alt="CNR" width="120" height="60" style="object-fit:contain">
-      <div class="border-start border-secondary ps-3 text-start">
-        <div class="text-secondary fs-5">Dipartimento</div>
-        <div class="text-secondary fw-bold fs-4">Scienze Biomediche</div>
+    <div class="d-flex justify-content-center align-items-center gap-4 mb-4">
+      <span class="cnr-dip-logo" aria-label="CNR">CNR</span>
+      <div class="border-start border-secondary ps-4 text-start">
+        <div class="cnr-dip-subtitle fs-4">Dipartimento</div>
+        <div class="cnr-dip-name fw-bold fs-3">Scienze Biomediche</div>
       </div>
     </div>
     <div class="mx-auto" style="max-width:60rem">
