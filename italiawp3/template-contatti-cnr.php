@@ -58,7 +58,7 @@ $cnr_strutture = array(
 ?>
 
 <!-- Breadcrumb -->
-<div class="container pt-4">
+<div class="container-xxl pt-4">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>

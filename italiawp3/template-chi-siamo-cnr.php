@@ -19,7 +19,7 @@ $cnr_contatori = array(
 ?>
 
 <!-- Breadcrumb -->
-<div class="container pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -29,7 +29,7 @@ $cnr_contatori = array(
 </div>
 
 <!-- Chi siamo -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-chi-siamo-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-chi-siamo-title">
   <div class="container">
     <div class="row">
       <div class="col-12">
@@ -45,53 +45,61 @@ $cnr_contatori = array(
 
 <!-- La nostra mission -->
 <section class="cnr-section-valorizzare-risultati bg-dark pt-5 pb-5" aria-labelledby="cnr-mission-title">
-  <div class="container-xxl">
+  <div class="container">
     <div class="row">
-      <div class="col-12 col-lg-10">
+      <div class="col-12">
         <h2 id="cnr-mission-title" class="cnr-section-title text-white mt-0">La nostra mission</h2>
         <p class="cnr-section-summary text-white mt-0">Promuoviamo e coordiniamo l'integrazione e la valorizzazione della ricerca scientifica e tecnologica, con l'obiettivo di produrre nuova conoscenza e favorirne l'applicazione a beneficio della società, dell'economia e dell'ambiente. Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
       </div>
     </div>
     <div class="row hp-cards justify-content-center">
-      <?php foreach ($cnr_contatori as $contatore) : ?>
-        <div class="col-12 col-md-6 col-lg-3 mb-3">
-          <article class="it-card it-card-banner rounded shadow-sm">
-            <div class="it-card-inline-content">
-              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
-              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+      <div class="col-12 col-lg-10">
+        <div class="row hp-cards justify-content-center">
+          <?php foreach ($cnr_contatori as $contatore) : ?>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+              <article class="it-card it-card-banner it-card-height-full rounded shadow-sm">
+                <div class="it-card-inline-content">
+                  <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
+                  <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+                </div>
+              </article>
             </div>
-          </article>
+          <?php endforeach; ?>
         </div>
-      <?php endforeach; ?>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Le sedi CNR -->
-<section class="pb-5">
+<section class="cnr-banner-sedi pt-5 pb-5" aria-labelledby="cnr-sedi-title">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale">
-      <div class="row">
-        <div class="col-12 col-md-6 col-lg-5">
-          <h2 class="it-card-title text-white mb-3">Le sedi CNR</h2>
-          <div class="it-card-body">
-            <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-            <a class="btn btn-primary" href="#">Scopri le nostre sedi</a>
+    <div class="row justify-content-center">
+      <div class="col-12">
+        <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-5">
+              <h2 class="it-card-title text-white mb-3">Le sedi CNR</h2>
+              <div class="it-card-body">
+                <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+                <a class="btn btn-primary" href="#">Scopri le nostre sedi</a>
+              </div>
+            </div>
           </div>
-        </div>
+          <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img">
+        </article>
       </div>
-      <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img" alt="">
-    </article>
+    </div>
   </div>
 </section>
 
 <!-- Il nostro statuto -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-statuto-title">
-  <div class="container-xxl">
+<section class="pb-5" aria-labelledby="cnr-statuto-title">
+  <div class="container">
     <div class="row">
       <div class="col-12 text-center">
         <h2 id="cnr-statuto-title" class="cnr-section-title text-primary mt-0">Il nostro statuto</h2>
-        <p class="mx-auto" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+        <p class="mt-0">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
         <a class="btn btn-primary mt-3" href="#">Vai allo statuto completo</a>
       </div>
     </div>

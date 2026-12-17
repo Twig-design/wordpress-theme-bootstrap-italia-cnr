@@ -264,7 +264,7 @@ if (empty($cnr_cards)) {
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10">
-        <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark">
+        <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
           <div class="row">
             <div class="col-12 col-md-6 col-lg-5">
               <h2 class="it-card-title text-white mb-3">Dona il 5x1000 alla Ricerca</h2>
