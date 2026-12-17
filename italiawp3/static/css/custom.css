@@ -17,7 +17,7 @@
 .cnr-section-impact .hp-cards{margin-top:16px;margin-bottom:-320px}
 .cnr-banner-5x1000 .it-card, .cnr-banner-sedi .it-card{padding:48px;position:relative;background: linear-gradient(90deg, #002F5F 50%, #000F1F 100.02%);}
 .cnr-banner-5x1000 .it-card .tr-img, .cnr-banner-sedi .it-card .tr-img{position:absolute;top:0;right:0;max-width:50%;max-height:90%;border-bottom-left-radius:150px}
-@media(min-width:992px){.cnr-section-stats .it-card.it-card-banner{padding:var(--bsi-spacing-xl) 20px;}}
+@media(min-width:992px){.cnr-section-stats .it-card.it-card-banner, .cnr-section-valorizzare-risultati .it-card.it-card-banner{padding:var(--bsi-spacing-xl) 20px;}}
 @media(max-width:1399px){.cnr-hero .tr-img{right:0;left:unset;transform:none;max-width:calc(50% - 48px);}}
 @media(max-width:767px){.cnr-hero .tr-img{display:block;margin-top:24px;position:static;width:calc(100% - 24px);max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;margin-left:auto;margin-right:auto;}.cnr-banner-5x1000 .it-card .tr-img, .cnr-banner-sedi .it-card .tr-img{margin-top:24px;position:static;width:100%;max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;}}
 @media(max-width:575px){.cnr-banner-5x1000 .it-card, .cnr-banner-sedi .it-card{padding:24px;}}

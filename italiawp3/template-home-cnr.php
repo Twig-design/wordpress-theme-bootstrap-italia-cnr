@@ -62,7 +62,7 @@ if (empty($cnr_cards)) {
 <section class="cnr-hero bg-dark pt-5 pb-5" aria-labelledby="cnr-hero-title">
   <div class="container-xxl">
     <div class="row">
-      <div class="col-12 col-lg-6">
+      <div class="col-12 col-md-6">
         <h1 id="cnr-hero-title" class="cnr-hero-title text-white mt-0">Il portale per chi si occupa di Ricerca</h1>
         <p class="cnr-hero-summary text-white mt-0">Cosa vuoi trovare? Cosa stai cercando?</p>
         <form class="cnr-hero-search input-group mt-4 mb-4" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">

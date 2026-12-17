@@ -53,7 +53,7 @@ $cnr_contatori = array(
       </div>
     </div>
     <div class="row hp-cards justify-content-center">
-      <div class="col-12 col-lg-10">
+      <div class="col-12 col-xl-10">
         <div class="row hp-cards justify-content-center">
           <?php foreach ($cnr_contatori as $contatore) : ?>
             <div class="col-12 col-md-6 col-lg-3 mb-3">
@@ -75,7 +75,7 @@ $cnr_contatori = array(
 <section class="cnr-banner-sedi pt-5 pb-5" aria-labelledby="cnr-sedi-title">
   <div class="container">
     <div class="row justify-content-center">
-      <div class="col-12">
+      <div class="col-12 col-lg-11">
         <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
           <div class="row">
             <div class="col-12 col-md-6 col-lg-5">
