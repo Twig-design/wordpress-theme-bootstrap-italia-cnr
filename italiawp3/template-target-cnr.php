@@ -24,17 +24,25 @@ for ($i = 0; $i < 6; $i++) {
 ?>
 
 <!-- Hero -->
-<section class="cnr-hero cnr-hero-page bg-dark pt-5 pb-5" aria-labelledby="cnr-target-title">
-  <div class="container-xxl">
-    <div class="row">
-      <div class="col-12 col-lg-8">
-        <p class="text-white-50 mb-2">Cittadini</p>
-        <h1 id="cnr-target-title" class="cnr-hero-title text-white mt-0">Il CNR per i cittadini</h1>
-        <p class="cnr-hero-summary text-white mt-0">Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
+<section class="it-hero-wrapper it-dark it-overlay" aria-labelledby="cnr-target-title">
+  <div class="img-responsive-wrapper">
+    <div class="img-responsive">
+      <div class="img-wrapper">
+        <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" alt="">
       </div>
     </div>
   </div>
-  <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img" alt="">
+  <div class="container-xxl">
+    <div class="row">
+      <div class="col-12 col-lg-8">
+        <div class="it-hero-text-wrapper">
+          <span class="it-category">Cittadini</span>
+          <h1 id="cnr-target-title" class="no_toc">Il CNR per i cittadini</h1>
+          <p>Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- Breadcrumb -->

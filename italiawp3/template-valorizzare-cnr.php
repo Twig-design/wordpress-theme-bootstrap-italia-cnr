@@ -12,13 +12,22 @@ get_header();
 ?>
 
 <!-- Hero -->
-<section class="cnr-hero cnr-hero-page bg-dark pt-5 pb-5" aria-labelledby="cnr-valorizzare-title">
+<section class="it-hero-wrapper it-dark it-overlay" aria-labelledby="cnr-valorizzare-title">
+  <div class="img-responsive-wrapper">
+    <div class="img-responsive">
+      <div class="img-wrapper">
+        <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" alt="">
+      </div>
+    </div>
+  </div>
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 col-lg-8">
-        <p class="text-white-50 mb-2">I nostri obiettivi</p>
-        <h1 id="cnr-valorizzare-title" class="cnr-hero-title text-white mt-0">Valorizzare la Ricerca</h1>
-        <p class="cnr-hero-summary text-white mt-0">Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
+        <div class="it-hero-text-wrapper">
+          <span class="it-category">I nostri obiettivi</span>
+          <h1 id="cnr-valorizzare-title" class="no_toc">Valorizzare la Ricerca</h1>
+          <p>Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
+        </div>
       </div>
     </div>
   </div>

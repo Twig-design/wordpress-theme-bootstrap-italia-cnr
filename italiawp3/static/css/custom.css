@@ -23,7 +23,6 @@
 @media(max-width:575px){.cnr-banner-5x1000 .it-card, .cnr-banner-sedi .it-card{padding:24px;}}
 
 /* Template pagine CNR (News, Eventi, Articolo, Dipartimento, Valorizzare) */
-.cnr-hero-page .tr-img{max-width:40%;pointer-events:none;}
 .cnr-hero-dipartimento{position:relative;overflow:hidden;background:linear-gradient(99.28deg, #5B3FA8 0%, #2A1B4E 100%);}
 .cnr-section-dip-progetti{position:relative;background:linear-gradient(90deg, rgba(91, 63, 168, 0.95) 0%, rgba(0, 47, 95, 1) 55%, rgba(0, 15, 31, 1) 100%);margin-bottom:260px}
 .cnr-section-dip-progetti:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:400px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
