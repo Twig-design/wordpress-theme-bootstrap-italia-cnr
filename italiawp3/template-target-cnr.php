@@ -36,9 +36,9 @@ for ($i = 0; $i < 6; $i++) {
     <div class="row">
       <div class="col-12 col-lg-8">
         <div class="it-hero-text-wrapper">
-          <span class="it-category">Cittadini</span>
-          <h1 id="cnr-target-title" class="no_toc">Il CNR per i cittadini</h1>
-          <p>Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
+          <span class="it-category mb-4">Cittadini</span>
+          <h1 id="cnr-target-title" class="no_toc mb-4 mt-0">Il CNR per i cittadini</h1>
+          <p class="m-0">Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus.</p>
         </div>
       </div>
     </div>
