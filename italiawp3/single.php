@@ -94,7 +94,7 @@ if (empty($cnr_correlate)) {
 ?>
 
 <article class="pt-5 pb-5">
-  <div class="container">
+  <div class="container-xxl">
     <nav aria-label="breadcrumb" class="mb-4">
       <ol class="breadcrumb">
         <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -102,115 +102,128 @@ if (empty($cnr_correlate)) {
         <li class="breadcrumb-item active" aria-current="page"><?php echo $cnr_is_evento ? 'Evento' : 'Articolo'; ?></li>
       </ol>
     </nav>
+  </div>
 
-    <header class="mb-4">
-      <h1 class="cnr-section-title text-primary mt-0"><?php echo esc_html($cnr_title); ?></h1>
-      <p class="lead"><?php echo has_excerpt() ? wp_kses_post(get_the_excerpt()) : 'Abstract del video. Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut'; ?></p>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+        <header class="pt-5 pb-5">
+          <h1 class="cnr-section-title text-primary mt-0 mb-4"><?php echo esc_html($cnr_title); ?></h1>
+          <p class="lead mt-0 mb-4"><?php echo has_excerpt() ? wp_kses_post(get_the_excerpt()) : 'Abstract del video. Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut'; ?></p>
 
-      <?php if (true) : ?>
-        <!-- Casistica evento: meta luogo e date -->
-        <?php if ($cnr_luogo) : ?>
-          <p class="d-flex align-items-center gap-2 mt-4 mb-2">
-            <svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-pin"></use></svg>
-            <?php echo esc_html($cnr_luogo); ?>
-          </p>
-        <?php endif; ?>
-        <?php if ($cnr_data_ev) : ?>
-          <p class="d-flex align-items-center gap-2 mb-4">
-            <svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-calendar"></use></svg>
-            <?php echo esc_html($cnr_data_ev); ?>
-          </p>
-        <?php endif; ?>
-      <?php endif; ?>
+          <?php if (true) : ?>
+            <!-- Casistica evento: meta luogo e date -->
+            <?php if ($cnr_luogo) : ?>
+              <p class="d-flex align-items-center text-info gap-2 mt-2 mb-2">
+                <svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-map-marker"></use></svg>
+                <?php echo esc_html($cnr_luogo); ?>
+              </p>
+            <?php endif; ?>
+            <?php if ($cnr_data_ev) : ?>
+              <p class="d-flex align-items-center text-info gap-2 mt-2 mb-2">
+                <svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-calendar"></use></svg>
+                <?php echo esc_html($cnr_data_ev); ?>
+              </p>
+            <?php endif; ?>
+          <?php endif; ?>
 
-      <div class="fw-bold small text-uppercase mb-2">Argomenti</div>
-      <div class="d-flex flex-wrap gap-2">
-        <?php if ($cnr_terms) : ?>
-          <?php foreach ($cnr_terms as $t) : ?>
-            <span class="chip chip-warning"><span class="chip-label"><?php echo esc_html($t->name); ?></span></span>
-          <?php endforeach; ?>
+          <div class="fw-bold small text-uppercase mt-5 mb-3">Argomenti</div>
+          <div class="d-flex flex-wrap gap-2">
+            <?php if ($cnr_terms) : ?>
+              <?php foreach ($cnr_terms as $t) : ?>
+                <span class="chip chip-warning ms-0"><span class="chip-label"><?php echo esc_html($t->name); ?></span></span>
+              <?php endforeach; ?>
+            <?php else : ?>
+              <span class="chip chip-warning ms-0"><span class="chip-label">Categoria</span></span>
+              <span class="chip chip-warning ms-0"><span class="chip-label">Categoria</span></span>
+              <span class="chip chip-warning ms-0"><span class="chip-label">Categoria</span></span>
+              <span class="chip chip-warning ms-0"><span class="chip-label">Categoria</span></span>
+            <?php endif; ?>
+          </div>
+        </header>
+
+        <?php if ($cnr_video) : ?>
+          <!-- Casistica video: player 16:9 e trascrizione -->
+          <div class="ratio ratio-16x9 bg-dark rounded-top mb-0 d-flex align-items-center justify-content-center">
+            <a class="btn btn-outline-light rounded-circle p-3" href="<?php echo esc_url($cnr_video); ?>" aria-label="Riproduci il video">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
+            </a>
+          </div>
+          <?php if ($cnr_trascr) : ?>
+            <div class="border rounded-bottom p-3 mb-4">
+              <button class="btn btn-link text-primary fw-bold p-0 d-flex align-items-center justify-content-between w-100 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#cnr-trascrizione" aria-expanded="false" aria-controls="cnr-trascrizione">
+                <span>Trascrizione</span>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-down"></use></svg>
+              </button>
+              <div class="collapse mt-3" id="cnr-trascrizione">
+                <p class="mb-0"><?php echo esc_html($cnr_trascr); ?></p>
+              </div>
+            </div>
+          <?php endif; ?>
+        <?php elseif (has_post_thumbnail()) : ?>
+          <figure class="figure ratio ratio-16x9 img-full mb-4">
+            <?php the_post_thumbnail('large', array('class' => 'figure-img img-fluid w-100 rounded', 'alt' => '')); ?>
+          </figure>
         <?php else : ?>
-          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
-          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
-          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
-          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
-        <?php endif; ?>
-      </div>
-    </header>
-
-    <?php if ($cnr_video) : ?>
-      <!-- Casistica video: player 16:9 e trascrizione -->
-      <div class="ratio ratio-16x9 bg-dark rounded-top mb-0 d-flex align-items-center justify-content-center">
-        <a class="btn btn-outline-light rounded-circle p-3" href="<?php echo esc_url($cnr_video); ?>" aria-label="Riproduci il video">
-          <svg class="icon icon-lg" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
-        </a>
-      </div>
-      <?php if ($cnr_trascr) : ?>
-        <div class="border rounded-bottom p-3 mb-4">
-          <button class="btn btn-link text-primary fw-bold p-0 d-flex align-items-center justify-content-between w-100 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#cnr-trascrizione" aria-expanded="false" aria-controls="cnr-trascrizione">
-            <span>Trascrizione</span>
-            <svg class="icon icon-sm" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-down"></use></svg>
-          </button>
-          <div class="collapse mt-3" id="cnr-trascrizione">
-            <p class="mb-0"><?php echo esc_html($cnr_trascr); ?></p>
+          <!-- Casistica video dimostrativa (tavola News) -->
+          <div class="ratio ratio-16x9 bg-dark rounded-top mb-0 d-flex align-items-center justify-content-center">
+            <span class="btn btn-outline-light rounded-circle p-3" aria-hidden="true">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
+            </span>
           </div>
-        </div>
-      <?php endif; ?>
-    <?php elseif (has_post_thumbnail()) : ?>
-      <figure class="figure ratio ratio-16x9 img-full mb-4">
-        <?php the_post_thumbnail('large', array('class' => 'figure-img img-fluid w-100 rounded', 'alt' => '')); ?>
-      </figure>
-    <?php else : ?>
-      <!-- Casistica video dimostrativa (tavola News) -->
-      <div class="ratio ratio-16x9 bg-dark rounded-top mb-0 d-flex align-items-center justify-content-center">
-        <span class="btn btn-outline-light rounded-circle p-3" aria-hidden="true">
-          <svg class="icon icon-lg" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
-        </span>
-      </div>
-      <?php if ($cnr_trascr) : ?>
-        <div class="border rounded-bottom p-3 mb-4">
-          <button class="btn btn-link text-primary fw-bold p-0 d-flex align-items-center justify-content-between w-100 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#cnr-trascrizione" aria-expanded="false" aria-controls="cnr-trascrizione">
-            <span>Trascrizione</span>
-            <svg class="icon icon-sm" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-down"></use></svg>
-          </button>
-          <div class="collapse mt-3" id="cnr-trascrizione">
-            <p class="mb-0"><?php echo esc_html($cnr_trascr); ?></p>
-          </div>
-        </div>
-      <?php endif; ?>
-    <?php endif; ?>
-
-    <div class="cnr-article-body">
-      <?php if (get_the_content()) : ?>
-        <?php the_content(); ?>
-      <?php else : ?>
-        <p>Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus. Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras.</p>
-      <?php endif; ?>
-
-      <?php if (true) : ?>
-        <!-- Casistica evento: organizzazione -->
-        <div class="row mt-4">
-          <?php if ($cnr_org) : ?>
-            <div class="col-12 col-md-6 mb-3">
-              <strong>Organizzato da:</strong><br>
-              <?php echo nl2br(esc_html($cnr_org)); ?>
+          <?php if ($cnr_trascr) : ?>
+            <div class="border rounded-bottom p-3 mb-4">
+              <button class="btn btn-link text-primary fw-bold p-0 d-flex align-items-center justify-content-between w-100 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#cnr-trascrizione" aria-expanded="false" aria-controls="cnr-trascrizione">
+                <span>Trascrizione</span>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-down"></use></svg>
+              </button>
+              <div class="collapse mt-3" id="cnr-trascrizione">
+                <p class="mb-0"><?php echo esc_html($cnr_trascr); ?></p>
+              </div>
             </div>
           <?php endif; ?>
-          <?php if ($cnr_referente) : ?>
-            <div class="col-12 col-md-6 mb-3">
-              <strong>Referente organizzativo:</strong><br>
-              <?php echo nl2br(esc_html($cnr_referente)); ?>
-            </div>
-          <?php endif; ?>
-        </div>
-        <?php if ($cnr_accesso) : ?>
-          <p class="mt-3 mb-1"><strong>Modalità di accesso:</strong> <?php echo esc_html($cnr_accesso); ?></p>
-          <p><a href="#" class="text-accent fw-bold">Iscriviti all’evento</a></p>
         <?php endif; ?>
-      <?php endif; ?>
 
-      <div class="small text-uppercase mt-4 mb-1">Pagina aggiornata il</div>
-      <time class="it-card-date"><?php echo get_the_modified_date('j F Y'); ?></time>
+        <div class="cnr-article-body">
+          <?php if (get_the_content()) : ?>
+            <?php the_content(); ?>
+          <?php else : ?>
+            <p>Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus. Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras.</p>
+          <?php endif; ?>
+
+          <?php if (true) : ?>
+            <!-- Casistica evento: organizzazione -->
+            <div class="row mt-5">
+              <?php if ($cnr_org) : ?>
+                <div class="col-12 col-md-6 mb-3">
+                  <p class="text-secondary">
+                    <strong>Organizzato da:</strong><br>
+                    <?php echo nl2br(esc_html($cnr_org)); ?>
+                  </p>
+                </div>
+              <?php endif; ?>
+              <?php if ($cnr_referente) : ?>
+                <div class="col-12 col-md-6 mb-3">
+                  <p class="text-secondary">
+                    <strong>Referente organizzativo:</strong><br>
+                    <?php echo nl2br(esc_html($cnr_referente)); ?>
+                  </p>
+                </div>
+              <?php endif; ?>
+            </div>
+            <?php if ($cnr_accesso) : ?>
+              <p class="mt-3 mb-1 text-secondary">
+                <strong>Modalità di accesso:</strong><br>
+                <?php echo esc_html($cnr_accesso); ?><br>
+                <a href="#" class="text-accent">Iscriviti all’evento</a>
+              </p>
+            <?php endif; ?>
+          <?php endif; ?>
+
+          <div class="small text-uppercase mt-5 mb-1 text-secondary">Pagina aggiornata il</div>
+          <time class="it-card-date text-secondary"><?php echo get_the_modified_date('j F Y'); ?></time>
+        </div>
+      </div>
     </div>
   </div>
 </article>

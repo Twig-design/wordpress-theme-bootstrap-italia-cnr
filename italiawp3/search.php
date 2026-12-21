@@ -41,39 +41,44 @@ if (empty($cnr_risultati)) {
 ?>
 
 <!-- Ricerca -->
-<section class="pt-5 pb-3" aria-labelledby="cnr-ricerca-title">
+<section class="pt-5 pb-3 cnr-section-search" aria-labelledby="cnr-ricerca-title">
   <div class="container">
     <div class="row">
       <div class="col-12">
-        <h1 id="cnr-ricerca-title" class="cnr-section-title text-primary mt-0">Ricerca</h1>
+        <h1 id="cnr-ricerca-title" class="cnr-section-title text-primary mt-0 mb-4">Ricerca</h1>
 
-        <div class="fw-bold text-info mb-2">Ambito di ricerca</div>
+        <div class="text-secondary mb-3">Ambito di ricerca</div>
         <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-          <span class="me-1">Vista</span>
+          <span class="me-1 text-secondary">Vista</span>
           <button type="button" class="chip chip-primary chip-pointer active ms-0"><span class="chip-label">Amministratore</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Utente</span></button>
-          <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Sito nel risultati</span></button>
           <span class="mx-2 d-none d-md-inline"></span>
+          <span class="me-1 text-secondary">Sito nel risultati</span>
           <button type="button" class="chip chip-primary chip-pointer active ms-0"><span class="chip-label">Auto</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Multilingua</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Solo singola</span></button>
         </div>
 
         <form class="input-group mb-3" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">
-          <label class="visually-hidden" for="cnr-search-field">Cerca</label>
-          <input type="text" class="form-control" id="cnr-search-field" name="s" value="<?php echo esc_attr($cnr_query); ?>" placeholder="Cerca" required>
-          <button class="btn btn-primary" type="submit">Cerca</button>
+          <div class="input-group">
+            <span class="input-group-text"><svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use></svg></span>
+            <label class="visually-hidden" for="cnr-search-field">Cerca</label>
+            <input type="text" class="form-control" id="cnr-search-field" name="s" value="<?php echo esc_attr($cnr_query); ?>" placeholder="Cerca" required>
+            <div class="input-group-append">
+              <button class="btn btn-primary" type="submit">Cerca</button>
+            </div>
+          </div>
         </form>
 
         <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-          <span class="me-1">Tipo:</span>
+          <span class="me-1 text-secondary">Tipo:</span>
           <button type="button" class="chip chip-primary chip-pointer active ms-0"><span class="chip-label">Tutti</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">PDF (122)</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Html (96)</span></button>
           <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label">Label</span></button>
         </div>
 
-        <p class="mb-0">Risultati 1-<?php echo count($cnr_risultati); ?> su <?php echo esc_html($cnr_totale); ?></p>
+        <p class="mb-0 text-secondary">Risultati 1-<?php echo count($cnr_risultati); ?> su <?php echo esc_html($cnr_totale); ?></p>
       </div>
     </div>
   </div>
@@ -85,15 +90,12 @@ if (empty($cnr_risultati)) {
     <div class="row">
       <div class="col-12">
         <?php foreach ($cnr_risultati as $item) : ?>
-          <article class="it-card rounded shadow-sm mb-3">
+          <article class="it-card rounded shadow-sm mt-4 mb-5">
             <h2 class="it-card-title"><a href="<?php echo esc_url($item['url']); ?>"><?php echo esc_html($item['title']); ?></a></h2>
             <div class="it-card-body">
               <p class="it-card-text"><?php echo esc_html($item['text']); ?></p>
             </div>
-            <footer class="it-card-footer">
-              <div class="it-card-taxonomy">
-                <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($item['cat']); ?></a>
-              </div>
+            <footer class="it-card-footer justify-content-start">
               <time class="it-card-date"><?php echo esc_html($item['date']); ?></time>
             </footer>
           </article>
