@@ -199,7 +199,7 @@ $cnr_dipartimenti = array(
     </div>
     <div class="row">
       <div class="col-12">
-        <div class="it-carousel-wrapper it-carousel-landscape-abstract cnr-carousel-inline splide" data-bs-carousel-splide>
+        <div class="it-carousel-wrapper it-carousel-landscape-abstract-arrow-visible cnr-carousel-inline splide" data-bs-carousel-splide>
           <div class="splide__track">
             <ul class="splide__list">
               <?php foreach (array_slice($cnr_cards, 0, 3) as $card) : ?>
