@@ -156,6 +156,14 @@ function italiawp3_dymanic_styles() {
     // Il chip al passaggio usa $color_50_bordo come sfondo: il testo va misurato su quello.
     $on_color_50_bordo = italiawp3_best_text_color($color_50_bordo);
 
+    /* Hover dei bottoni primary. Per il default CNR (#002F5F) il token del design system
+       e' #0059B3: la derivazione $color_90 (primario -20% luminosita') collassava sul nero.
+       Con un primario personalizzato nel customizer l'hover si deriva schiarendolo. */
+    $btn_primary_hover = (strtolower($main_color) === '#002f5f')
+        ? '#0059b3'
+        : italiawp3_shade($main_color_HSL, 0, +20/100);
+    $on_btn_primary_hover = italiawp3_best_text_color($btn_primary_hover);
+
     // Link del footer. $color_compl_link_footer ha luminosita' fissa all'80%: come
     // colore di testo non raggiunge mai la soglia su fondo chiaro, e su fondo scuro
     // dipende dalla tinta. Va misurato sullo sfondo su cui viene davvero stampato.
@@ -608,8 +616,16 @@ label {
     border-color: {$color_50_bordo} !important;
 }
 
-.btn-primary {
-    border-color: {$color_50} !important;
+/* Bordo del btn-primary rimosso: con !important bloccava le varianti della libreria
+   (es. btn-primary bianco su .bg-dark). I bottoni seguono il design system. */
+
+/* Il colore dei bottoni primary resta modificabile dal customizer, ma passa dai token
+   del design system invece che da regole !important sui selettori: cosi' valgono per
+   hover, focus, chip e varianti (es. btn-primary bianco su .bg-dark). Default CNR:
+   primario #002F5F, hover #0059B3. */
+:root {
+    --bsi-color-background-primary: {$color_50};
+    --bsi-color-btn-primary-hover: {$btn_primary_hover};
 }
 
 .btn-outline-primary {
@@ -628,21 +644,15 @@ label {
     color: {$on_color_50_bordo} !important;
 }
 
+/* btn-primary escluso: background e colore testo derivano da bootstrap-italia, altrimenti
+   l'!important inline bloccava le varianti (btn-primary bianco su .bg-dark, hover #0059B3). */
 .u-background-50,
 .Header-navbar,
 .Bullets>li:before, .Share-revealIcon, .Share>ul>li,
 .Header-searchTrigger button,
 .has-colore-primario-background-color,
-.flag-icon, .btn-primary {
+.flag-icon {
     background-color: {$color_50} !important;
-}
-
-/* Il testo del bottone primario non era mai adattato allo sfondo: restava il #fff di
-   bootstrap-italia anche con un primario chiaro. */
-.btn-primary,
-.btn-primary:hover,
-.btn-primary:focus {
-    color: {$on_color_50} !important;
 }
 
 /* Blocco Buttons di Gutenberg. Il tema non l'aveva mai vestito: restava la pillola grigia
@@ -665,17 +675,17 @@ label {
     color: {$on_color_50} !important;
 }
 
-/* Al passaggio il fondo scende a $color_90, lo stesso di .btn-primary:hover; il testo va
-   rimisurato su quello. */
+/* Al passaggio il fondo scende al colore hover dei bottoni ($btn_primary_hover, #0059B3
+   di default): $color_90 collassava sul nero. Il testo va rimisurato su quello. */
 .wp-block-button:not(.is-style-outline) > .wp-block-button__link:not([class*=\"-background-color\"]):not([style*=\"background\"]):hover,
 .wp-block-button:not(.is-style-outline) > .wp-block-button__link:not([class*=\"-background-color\"]):not([style*=\"background\"]):focus {
-    background-color: {$color_90} !important;
-    border-color: {$color_90} !important;
+    background-color: {$btn_primary_hover} !important;
+    border-color: {$btn_primary_hover} !important;
 }
 
 .wp-block-button:not(.is-style-outline) > .wp-block-button__link:not(.has-text-color):not([style*=\"color\"]):hover,
 .wp-block-button:not(.is-style-outline) > .wp-block-button__link:not(.has-text-color):not([style*=\"color\"]):focus {
-    color: {$on_color_90} !important;
+    color: {$on_btn_primary_hover} !important;
 }
 
 /* Variante \"contorno\": fondo trasparente, quindi vale la coppia su fondo chiaro, come

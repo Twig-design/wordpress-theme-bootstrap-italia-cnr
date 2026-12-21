@@ -66,11 +66,11 @@ if (empty($cnr_cards)) {
         <h1 id="cnr-hero-title" class="cnr-hero-title text-white mt-0">Il portale per chi si occupa di Ricerca</h1>
         <p class="cnr-hero-summary text-white mt-0">Cosa vuoi trovare? Cosa stai cercando?</p>
         <form class="cnr-hero-search input-group mt-4 mb-4" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">
-          <label class="visually-hidden" for="cnr-hero-search-field">Cosa stai cercando?</label>
-          <input type="text" class="form-control" id="cnr-hero-search-field" name="s" placeholder="Cosa stai cercando?" required>
-          <button class="btn btn-primary" type="submit" aria-label="Cerca">
-            <svg class="icon" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use></svg>
-          </button>
+          <div class="input-group">
+            <span class="input-group-text"><svg class="icon icon-sm icon-secondary" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use></svg></span>
+            <label class="visually-hidden" for="cnr-hero-search-field">Cosa stai cercando?</label>
+            <input type="text" class="form-control" id="cnr-hero-search-field" name="s" placeholder="Cosa stai cercando?" required>
+          </div>
         </form>
         <div class="cnr-hero-ctas">
           <a class="btn btn-primary" href="#cnr-intro">Il CNR</a>
