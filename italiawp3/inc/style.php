@@ -575,15 +575,15 @@ label {
 }
 
 /* Testo primario su fondo chiaro: $color_50_su_bianco garantisce 4.5:1 (1.4.3)
-   anche quando l'utente sceglie un primario chiaro, mantenendone tinta e saturazione. */
+   anche quando l'utente sceglie un primario chiaro, mantenendone tinta e saturazione.
+   Le chip sono escluse: derivano il testo dai token del design system, e un
+   !important qui impedirebbe lo stato .active con testo bianco su fondo pieno. */
 .Accordion--default .Accordion-link, .Accordion--plus .Accordion-link,
 .ErrorPage-subtitle, .ErrorPage-title, .Header-language-other a,
 .Linklist-link, .Linklist a, .Share-revealIcon.is-open, .Skiplinks>li>a,
 .Header-socialIcons [class*=\" Icon-\"], .Header-socialIcons [class^=Icon-],
 .has-colore-primario-color,
 .tutte,
-.chip.chip-primary,
-.chip.chip-primary>.chip-label,
 .scheda-argomento-lista-testo a,
 /* I bottoni sono esclusi: non sono link di testo, hanno un fondo proprio, e questa
    regola col suo !important vi stampava sopra il primario. I loro colori si decidono
@@ -626,6 +626,7 @@ label {
 :root {
     --bsi-color-background-primary: {$color_50};
     --bsi-color-btn-primary-hover: {$btn_primary_hover};
+    --bsi-color-text-primary: {$color_50_su_bianco};
 }
 
 .btn-outline-primary {
