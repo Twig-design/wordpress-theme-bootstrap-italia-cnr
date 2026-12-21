@@ -780,19 +780,12 @@ label {
     color: {$color_90};
 }
 
+/* Hover dei bottoni primary/outline derivato da bootstrap-italia (--bsi-color-btn-primary-hover,
+   #0059B3): il calcolo inline ($color_90 = primario -20% luminosita') collassava sul nero
+   con un primario scuro come #002F5F e l'!important lo imponeva a tutti i pulsanti. */
 .u-background-90,
-.Linklist-link.Linklist-link--lev1, .Linklist-link.Linklist-link--lev1:hover,
-.btn-primary:hover {
+.Linklist-link.Linklist-link--lev1, .Linklist-link.Linklist-link--lev1:hover {
     background-color: {$color_90} !important;
-}
-
-.btn-primary:hover, .btn-outline-primary:hover {
-    border-color: {$color_90} !important;
-}
-
-.btn-outline-primary:hover {
-    -webkit-box-shadow: inset 0 0 0 1px {$color_90};
-    box-shadow: inset 0 0 0 1px {$color_90};
 }
 
 .u-color-95 {
