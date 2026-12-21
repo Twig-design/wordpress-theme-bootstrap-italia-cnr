@@ -92,7 +92,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
 ?>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -102,10 +102,10 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
 </div>
 
 <!-- News in evidenza -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-news-evidenza-title">
-  <div class="container-xxl">
+<section class="pt-5 pb-5" aria-labelledby="cnr-news-evidenza-title">
+  <div class="container">
     <div class="row">
-      <div class="col-12 col-lg-10">
+      <div class="col-12">
         <h1 id="cnr-news-evidenza-title" class="cnr-section-title text-primary mt-0">News in evidenza</h1>
         <p class="cnr-section-summary mt-0">Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut</p>
       </div>
@@ -118,7 +118,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
               <?php foreach ($cnr_evidenza as $card) : ?>
                 <li class="splide__slide">
                   <div class="it-single-slide-wrapper p-2">
-                    <article class="it-card it-card-inline it-card-inline-rounded it-card-image rounded shadow-sm">
+                    <article class="it-card it-card-inline it-card-inline-rounded it-card-image shadow-sm">
                       <div class="it-card-inline-content">
                         <h2 class="it-card-title it-card-title-lg no_toc">
                           <a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a>
@@ -128,7 +128,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
                         </div>
                         <footer class="it-card-footer">
                           <div class="it-card-taxonomy">
-                            <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                            <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                           </div>
                           <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                         </footer>
@@ -153,20 +153,20 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
 </section>
 
 <!-- Tutte le news -->
-<section class="pb-5" aria-labelledby="cnr-tutte-news-title">
-  <div class="container-xxl">
+<section class="pt-5 pb-5" aria-labelledby="cnr-tutte-news-title">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-tutte-news-title" class="cnr-section-title text-primary mt-0">Tutte le news</h2>
       </div>
     </div>
     <form class="row g-3 mb-3" method="get" action="<?php echo esc_url(get_permalink()); ?>">
-      <div class="col-12 col-md-4">
-        <label class="form-label fw-bold" for="cnr-news-date">Data di pubblicazione</label>
-        <input type="text" class="form-control" id="cnr-news-date" name="data" placeholder="gg / mm / aa">
+      <div class="col-12 col-md-2">
+        <label class="form-label fw-bold text-info" for="cnr-news-date">Data di pubblicazione</label>
+        <input type="date" class="form-control" id="cnr-news-date" name="data" placeholder="gg / mm / aa">
       </div>
       <div class="col-12 col-md-4">
-        <label class="form-label fw-bold" for="cnr-news-area">Aree tematiche</label>
+        <label class="form-label fw-bold text-info" for="cnr-news-area">Aree tematiche</label>
         <select class="form-select" id="cnr-news-area" name="area">
           <option value="">Seleziona area tematica</option>
           <?php foreach (array('Società', 'Salute', 'Cultura', 'Ambiente', 'Innovazione') as $area) : ?>
@@ -175,7 +175,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
         </select>
       </div>
       <div class="col-12 col-md-4">
-        <label class="form-label fw-bold" for="cnr-news-dip">Dipartimento</label>
+        <label class="form-label fw-bold text-info" for="cnr-news-dip">Dipartimento</label>
         <select class="form-select" id="cnr-news-dip" name="dipartimento">
           <option value="">Seleziona dipartimento</option>
           <?php foreach (array('Scienze biomediche', 'Terra e Ambiente', 'Fisica e matematica', 'Bio e agroalimentare') as $dip) : ?>
@@ -185,15 +185,15 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
       </div>
     </form>
     <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
-      <button type="button" class="chip chip-primary"><span class="chip-label">Tutte</span></button>
+      <button type="button" class="chip chip-primary chip-pointer active ms-0"><span class="chip-label">Tutte</span></button>
       <?php foreach ($cnr_categorie as $cat) : ?>
-        <button type="button" class="chip"><span class="chip-label"><?php echo esc_html($cat); ?></span></button>
+        <button type="button" class="chip chip-primary chip-pointer ms-0"><span class="chip-label"><?php echo esc_html($cat); ?></span></button>
       <?php endforeach; ?>
     </div>
 
     <div class="row">
       <?php foreach ($cnr_cards as $card) : ?>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="col-12 col-md-6 col-lg-4 mt-4 mb-4">
           <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
             <div class="it-card-image-wrapper">
               <div class="ratio ratio-16x9">
@@ -208,7 +208,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
             </div>
             <footer class="it-card-footer">
               <div class="it-card-taxonomy">
-                <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
               </div>
               <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
             </footer>
@@ -217,7 +217,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
       <?php endforeach; ?>
     </div>
 
-    <nav class="d-flex justify-content-center pt-4" aria-label="Paginazione news">
+    <nav class="d-flex justify-content-center pt-5" aria-label="Paginazione news">
       <?php
       if ($news_query->max_num_pages > 1) {
         echo paginate_links(array(
@@ -248,9 +248,9 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
   <div class="container">
     <div class="row">
       <div class="col-12 text-center">
-        <h2 id="cnr-condividi-news-title" class="cnr-section-title text-primary mt-0">Hai una news da condividere?</h2>
-        <p class="mx-auto" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-        <a class="btn btn-primary mt-3" href="#">Vai alla pagina dedicata</a>
+        <h2 id="cnr-condividi-news-title" class="cnr-section-title text-primary mt-0 mb-3">Hai una news da condividere?</h2>
+        <p class="mx-auto mt-0 mb-0" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+        <a class="btn btn-primary mt-5" href="#">Vai alla pagina dedicata</a>
       </div>
     </div>
   </div>
