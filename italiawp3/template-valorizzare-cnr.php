@@ -34,7 +34,7 @@ get_header();
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -44,7 +44,7 @@ get_header();
 </div>
 
 <!-- Intro centrata -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
@@ -58,15 +58,15 @@ get_header();
 <!-- Banner programmi -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale text-center">
-      <h2 class="it-card-title text-white mb-4">Come si supporta una rete scientifica? Scopri i programmi</h2>
-      <a class="btn btn-primary" href="#">Scopri il supporto alla rete scientifica</a>
+    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+      <h2 class="it-card-title text-white mb-0">Come si supporta una rete scientifica? Scopri i programmi</h2>
+      <a class="btn btn-primary mt-5" href="#">Scopri il supporto alla rete scientifica</a>
     </article>
   </div>
 </section>
 
 <!-- I risultati della ricerca -->
-<section class="cnr-section-valorizzare-risultati bg-dark pt-5 pb-5" aria-labelledby="cnr-risultati-title">
+<section class="cnr-section-neg-counters bg-dark pt-5 pb-5" aria-labelledby="cnr-risultati-title">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12">
@@ -75,29 +75,33 @@ get_header();
       </div>
     </div>
     <div class="row hp-cards justify-content-center">
-      <?php foreach (array(
-        array('num' => '131.000', 'label' => 'Progetti conclusi'),
-        array('num' => '24.678', 'label' => 'Sottotitolo'),
-        array('num' => '24.678', 'label' => 'Sottotitolo'),
-        array('num' => '87.906', 'label' => 'Sottotitolo'),
-      ) as $contatore) : ?>
-        <div class="col-12 col-md-6 col-lg-3 mb-3">
-          <article class="it-card it-card-banner rounded shadow-sm">
-            <div class="it-card-inline-content">
-              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
-              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+      <div class="col-12 col-xl-11">
+        <div class="row hp-cards justify-content-center">
+          <?php foreach (array(
+            array('num' => '131.000', 'label' => 'Progetti conclusi'),
+            array('num' => '24.678', 'label' => 'Sottotitolo'),
+            array('num' => '24.678', 'label' => 'Sottotitolo'),
+            array('num' => '87.906', 'label' => 'Sottotitolo'),
+          ) as $contatore) : ?>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+              <article class="it-card it-card-banner rounded shadow-sm">
+                <div class="it-card-inline-content">
+                  <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
+                  <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+                </div>
+              </article>
             </div>
-          </article>
+          <?php endforeach; ?>
         </div>
-      <?php endforeach; ?>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Proprietà intellettuale -->
-<section class="pb-5">
+<section class="pt-5 pb-5">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded shadow-sm bg-dark cnr-card-orizzontale">
+    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
       <div class="row">
         <div class="col-12 col-md-6 col-lg-5">
           <h2 class="it-card-title text-white mb-3">Proprietà intellettuale</h2>
@@ -113,7 +117,7 @@ get_header();
 </section>
 
 <!-- Promozione e sostegno -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12">
@@ -122,21 +126,25 @@ get_header();
       </div>
     </div>
     <div class="row justify-content-center">
-      <?php foreach (array(
-        array('num' => '30', 'label' => 'spin-off'),
-        array('num' => '50', 'label' => 'startup'),
-        array('num' => '00', 'label' => 'Sottotitolo'),
-        array('num' => '00', 'label' => 'Sottotitolo'),
-      ) as $contatore) : ?>
-        <div class="col-12 col-md-6 col-lg-3 mb-3">
-          <article class="it-card it-card-banner rounded shadow-sm">
-            <div class="it-card-inline-content">
-              <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
-              <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+      <div class="col-12 col-xl-11">
+        <div class="row hp-cards justify-content-center">
+          <?php foreach (array(
+            array('num' => '30', 'label' => 'spin-off'),
+            array('num' => '50', 'label' => 'startup'),
+            array('num' => '00', 'label' => 'Sottotitolo'),
+            array('num' => '00', 'label' => 'Sottotitolo'),
+          ) as $contatore) : ?>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+              <article class="it-card it-card-banner rounded shadow-sm">
+                <div class="it-card-inline-content">
+                  <h3 class="it-card-title it-card-title-lg text-decoration-underline text-primary"><?php echo esc_html($contatore['num']); ?></h3>
+                  <div class="it-card-body"><p class="it-card-subtitle"><?php echo esc_html($contatore['label']); ?></p></div>
+                </div>
+              </article>
             </div>
-          </article>
+          <?php endforeach; ?>
         </div>
-      <?php endforeach; ?>
+      </div>
     </div>
     <div class="row">
       <div class="col-12 text-center pt-4">

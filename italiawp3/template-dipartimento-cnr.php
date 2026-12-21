@@ -42,7 +42,7 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -52,13 +52,13 @@ for ($i = 0; $i < 6; $i++) {
 </div>
 
 <!-- Presentazione -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container text-center">
     <div class="d-flex justify-content-center align-items-center gap-4 mb-4">
       <span class="cnr-dip-logo" aria-label="CNR">CNR</span>
       <div class="border-start border-secondary ps-4 text-start">
         <div class="cnr-dip-subtitle fs-4">Dipartimento</div>
-        <div class="cnr-dip-name fw-bold fs-3">Scienze Biomediche</div>
+        <div class="cnr-dip-name fs-3">Scienze Biomediche</div>
       </div>
     </div>
     <div class="mx-auto" style="max-width:60rem">
@@ -70,8 +70,8 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- I progetti -->
-<section id="cnr-progetti" class="cnr-section-dip-progetti bg-dark pt-5 pb-5" aria-labelledby="cnr-progetti-title">
-  <div class="container-xxl">
+<section id="cnr-progetti" class="cnr-section-dip-progetti pt-5 pb-5" aria-labelledby="cnr-progetti-title">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-progetti-title" class="cnr-section-title text-white mt-0">I progetti</h2>
@@ -100,7 +100,7 @@ for ($i = 0; $i < 6; $i++) {
                       </div>
                       <footer class="it-card-footer">
                         <div class="it-card-taxonomy">
-                          <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                          <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                         </div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
@@ -120,9 +120,9 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Accordi e partnership -->
-<section class="pb-5">
+<section class="pt-5 pb-5">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded shadow-sm bg-dark cnr-card-orizzontale">
+    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
       <div class="row">
         <div class="col-12 col-md-6 col-lg-5">
           <h2 class="it-card-title text-white mb-3">Accordi e partnership</h2>
@@ -139,7 +139,7 @@ for ($i = 0; $i < 6; $i++) {
 
 <!-- Gli eventi -->
 <section id="cnr-eventi" class="cnr-section-dip-eventi pt-5 pb-5" aria-labelledby="cnr-dip-eventi-title">
-  <div class="container-xxl">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-dip-eventi-title" class="cnr-section-title text-primary mt-0">Gli eventi</h2>
@@ -168,7 +168,7 @@ for ($i = 0; $i < 6; $i++) {
                       </div>
                       <footer class="it-card-footer">
                         <div class="it-card-taxonomy">
-                          <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                          <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                         </div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>

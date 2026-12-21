@@ -44,7 +44,7 @@ $cnr_contatori = array(
 </section>
 
 <!-- La nostra mission -->
-<section class="cnr-section-valorizzare-risultati bg-dark pt-5 pb-5" aria-labelledby="cnr-mission-title">
+<section class="cnr-section-neg-counters bg-dark pt-5 pb-5" aria-labelledby="cnr-mission-title">
   <div class="container">
     <div class="row">
       <div class="col-12">
@@ -53,7 +53,7 @@ $cnr_contatori = array(
       </div>
     </div>
     <div class="row hp-cards justify-content-center">
-      <div class="col-12 col-xl-10">
+      <div class="col-12 col-xl-11">
         <div class="row hp-cards justify-content-center">
           <?php foreach ($cnr_contatori as $contatore) : ?>
             <div class="col-12 col-md-6 col-lg-3 mb-3">

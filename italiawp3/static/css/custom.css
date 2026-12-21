@@ -13,38 +13,36 @@
 .it-carousel-wrapper.it-carousel-landscape-abstract-five-cols-arrow-visible .lined_slide:after{display:none;}
 .it-carousel-wrapper.it-carousel-landscape-abstract-five-cols-arrow-visible .it-card.it-card-banner{padding:16px 16px 24px}
 .cnr-section-impact{position:relative;background: linear-gradient(90deg, rgba(0, 89, 179, 0.9) 50%, rgba(0, 15, 31, 1) 100%);margin-bottom:260px}
-.cnr-section-impact:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:400px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-neg-counters{position:relative;background: linear-gradient(90deg, rgba(0, 89, 179, 0.9) 50%, rgba(0, 15, 31, 1) 100%);margin-bottom:100px}
+.cnr-section-impact:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-neg-counters:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-neg-counters .hp-cards{margin-top:16px;margin-bottom:-80px}
 .cnr-section-impact .hp-cards{margin-top:16px;margin-bottom:-320px}
-.cnr-banner-5x1000 .it-card, .cnr-banner-sedi .it-card, .cnr-banner-bandi .it-card, .cnr-banner-edu .it-card, .cnr-banner-newsletter .it-card{padding:48px;position:relative;background: linear-gradient(90deg, #002F5F 50%, #000F1F 100.02%);}
-.cnr-banner-5x1000 .it-card .tr-img, .cnr-banner-sedi .it-card .tr-img, .cnr-banner-bandi .it-card .tr-img, .cnr-banner-edu .it-card .tr-img, .cnr-banner-newsletter .it-card .tr-img{position:absolute;top:0;right:0;max-width:50%;max-height:90%;border-bottom-left-radius:150px}
 @media(min-width:992px){.cnr-section-stats .it-card.it-card-banner, .cnr-section-valorizzare-risultati .it-card.it-card-banner{padding:var(--bsi-spacing-xl) 20px;}}
 @media(max-width:1399px){.cnr-hero .tr-img{right:0;left:unset;transform:none;max-width:calc(50% - 48px);}}
-@media(max-width:767px){.cnr-hero .tr-img{display:block;margin-top:24px;position:static;width:calc(100% - 24px);max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;margin-left:auto;margin-right:auto;}.cnr-banner-5x1000 .it-card .tr-img, .cnr-banner-sedi .it-card .tr-img, .cnr-banner-bandi .it-card .tr-img, .cnr-banner-edu .it-card .tr-img, .cnr-banner-newsletter .it-card .tr-img{margin-top:24px;position:static;width:100%;max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;}}
-@media(max-width:575px){.cnr-banner-5x1000 .it-card, .cnr-banner-sedi .it-card, .cnr-banner-bandi .it-card, .cnr-banner-edu .it-card, .cnr-banner-newsletter .it-card{padding:24px;}}
+@media(max-width:767px){.cnr-hero .tr-img{display:block;margin-top:24px;position:static;width:calc(100% - 24px);max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;margin-left:auto;margin-right:auto;}}
 
 /* Template pagine CNR (News, Eventi, Articolo, Dipartimento, Valorizzare) */
-.cnr-hero-dipartimento{position:relative;overflow:hidden;background:linear-gradient(99.28deg, #5B3FA8 0%, #2A1B4E 100%);}
-.cnr-section-dip-progetti{position:relative;background:linear-gradient(90deg, rgba(91, 63, 168, 0.95) 0%, rgba(0, 47, 95, 1) 55%, rgba(0, 15, 31, 1) 100%);margin-bottom:260px}
-.cnr-section-dip-progetti:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:400px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
-.cnr-section-dip-progetti .hp-cards{margin-top:16px;margin-bottom:-320px}
+.cnr-hero-dipartimento{position:relative;overflow:hidden;background-color:rgba(102, 83, 173, 1);}
+.cnr-hero-dipartimento:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:100%;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-dip-progetti{position:relative;background: linear-gradient(90deg, rgba(102, 83, 173, 0.9) 50%, rgba(0, 15, 31, 1) 100%);
+;margin-bottom:420px}
+.cnr-section-dip-progetti:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-dip-progetti .hp-cards{margin-top:16px;margin-bottom:-460px}
 .cnr-section-valorizzare-risultati{position:relative;background:linear-gradient(90deg, rgba(0, 89, 179, 0.9) 50%, rgba(0, 15, 31, 1) 100%);margin-bottom:420px}
-.cnr-section-valorizzare-risultati:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:400px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-valorizzare-risultati:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
 .cnr-section-valorizzare-risultati .hp-cards{margin-top:16px;margin-bottom:-450px}
 .cnr-section-dip-eventi{background-color:var(--bsi-theme-primary-lighter);}
+/* Card banner piena senza immagine (Press room, URP, banner intro): gradiente e padding.
+   Le card con immagine usano la variante di libreria .it-card-banner-media. */
 .cnr-card-orizzontale{padding:48px;position:relative;overflow:hidden;background:linear-gradient(90deg, #002F5F 50%, #000F1F 100%) !important;}
-.cnr-card-orizzontale .tr-img{position:absolute;top:0;right:0;max-width:50%;max-height:90%;border-bottom-left-radius:150px}
 .cnr-article-body h2,.cnr-article-body h3{margin-top:var(--bsi-spacing-lg);margin-bottom:var(--bsi-spacing-sm);}
-@media(max-width:767px){.cnr-card-orizzontale .tr-img{margin-top:24px;position:static;width:100%;max-width:none;max-height:none;border-top-left-radius:24px;border-top-right-radius:24px;}}
 @media(max-width:575px){.cnr-card-orizzontale{padding:24px;}}
 .cnr-dip-logo{font-size:4.5rem;font-weight:700;line-height:1;color:var(--bsi-primary);letter-spacing:-0.02em;}
 .cnr-dip-subtitle,.cnr-dip-name{color:#5B3FA8;line-height:1.2;}
-.cnr-carousel-inline{max-width:none;width:calc(100% - 2*var(--bsi-carousel-arrow-offset));margin-right:auto;margin-left:auto;}
-.cnr-carousel-inline .splide__arrows{position:absolute;top:50%;right:calc(-1*var(--bsi-carousel-arrow-offset));left:calc(-1*var(--bsi-carousel-arrow-offset));z-index:1;display:flex;justify-content:space-between;pointer-events:none;}
-.cnr-carousel-inline .splide__arrows .splide__arrow{display:flex;align-items:center;justify-content:center;width:var(--bsi-carousel-arrow-size);height:var(--bsi-carousel-arrow-size);border:none;border-radius:50%;background:var(--bsi-carousel-arrow-background);pointer-events:all;}
-.cnr-carousel-inline .splide__arrows .splide__arrow svg{width:var(--bsi-carousel-arrow-icon-size);height:var(--bsi-carousel-arrow-icon-size);fill:var(--bsi-carousel-arrow-icon-color);}
-.cnr-carousel-inline .splide__arrows .splide__arrow--prev{transform:rotate(180deg);}
-.cnr-carousel-inline .splide__arrows .splide__arrow[disabled]{--bsi-carousel-arrow-background:var(--bsi-color-border-subtle);}
-.cnr-carousel-inline .splide__arrows .splide__arrow[disabled] svg{fill:var(--bsi-color-icon-disabled);}
+/* Larghezza piena per il carosello 1 colonna; frecce e larghezza derivano dalla
+   classe di libreria it-carousel-landscape-abstract-arrow-visible */
+.cnr-carousel-inline{max-width:none;}
 .cnr-img-rounded{border-radius:var(--bsi-radius-rounded);border-bottom-left-radius:150px;}
 .cnr-carousel-compact .it-card-inline .it-card-image-wrapper{flex:0 0 42%;}
 .cnr-carousel-compact .it-card-inline .it-card-inline-content{padding:var(--bsi-spacing-s);}

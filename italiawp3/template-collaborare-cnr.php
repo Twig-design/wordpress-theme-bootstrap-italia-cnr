@@ -38,7 +38,7 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -48,7 +48,7 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
 </div>
 
 <!-- Intro -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
@@ -62,7 +62,7 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
 <!-- Attività internazionale -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded shadow-sm bg-dark cnr-card-orizzontale">
+    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
       <div class="row">
         <div class="col-12 col-md-6 col-lg-5">
           <h2 class="it-card-title text-white mb-3">Attività internazionale</h2>
@@ -100,17 +100,13 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
             <h3 class="it-card-title it-card-title-icon">
               <a href="#"><?php echo esc_html($titolo); ?>
                 <div class="it-card-title-icon-wrapper">
-                  <svg class="icon icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-right-triangle"></use></svg>
+                  <svg class="icon icon-primary" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
                 </div>
               </a>
             </h3>
             <div class="it-card-body">
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della galleria media in massimo tre o quattro righe, senza troncamento.</p>
             </div>
-            <footer class="it-card-footer">
-              <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link">CATEGORIA</a></div>
-              <time class="it-card-date">data pubblicazione</time>
-            </footer>
           </article>
         </div>
       <?php endforeach; ?>
@@ -119,7 +115,7 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
 </section>
 
 <!-- Bandi di gara e avvisi -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
@@ -132,9 +128,9 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
 </section>
 
 <!-- Patrocini -->
-<section class="pb-5">
+<section class="pt-5 pb-5">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded shadow-sm bg-dark cnr-card-orizzontale">
+    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
       <div class="row">
         <div class="col-12 col-md-6 col-lg-5">
           <h2 class="it-card-title text-white mb-3">Patrocini</h2>
