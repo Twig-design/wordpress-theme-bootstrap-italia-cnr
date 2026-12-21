@@ -67,7 +67,7 @@ if (empty($cnr_cards)) {
         <p class="cnr-hero-summary text-white mt-0">Cosa vuoi trovare? Cosa stai cercando?</p>
         <form class="cnr-hero-search input-group mt-4 mb-4" method="get" role="search" action="<?php echo esc_url(home_url('/')); ?>">
           <div class="input-group">
-            <span class="input-group-text"><svg class="icon icon-sm icon-secondary" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use></svg></span>
+            <span class="input-group-text"><svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="<?php echo esc_url(get_template_directory_uri()); ?>/static/svg/sprites.svg#it-search"></use></svg></span>
             <label class="visually-hidden" for="cnr-hero-search-field">Cosa stai cercando?</label>
             <input type="text" class="form-control" id="cnr-hero-search-field" name="s" placeholder="Cosa stai cercando?" required>
           </div>
