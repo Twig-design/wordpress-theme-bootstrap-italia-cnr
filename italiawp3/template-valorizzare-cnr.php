@@ -97,7 +97,7 @@ get_header();
 <!-- Proprietà intellettuale -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale">
+    <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded shadow-sm bg-dark cnr-card-orizzontale">
       <div class="row">
         <div class="col-12 col-md-6 col-lg-5">
           <h2 class="it-card-title text-white mb-3">Proprietà intellettuale</h2>

@@ -63,7 +63,7 @@ $cnr_dipartimenti = array(
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -73,7 +73,7 @@ $cnr_dipartimenti = array(
 </div>
 
 <!-- Intro -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
@@ -92,7 +92,7 @@ $cnr_dipartimenti = array(
 </section>
 
 <!-- I progetti di Ricerca -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-progetti-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-progetti-title">
   <div class="container">
     <div class="row">
       <div class="col-12">
@@ -146,7 +146,7 @@ $cnr_dipartimenti = array(
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10">
-        <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
+        <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
           <div class="row">
             <div class="col-12 col-md-6 col-lg-5">
               <h2 class="it-card-title text-white mb-3">Bandi e dottorati</h2>
@@ -199,7 +199,7 @@ $cnr_dipartimenti = array(
     </div>
     <div class="row">
       <div class="col-12">
-        <div class="it-carousel-wrapper it-carousel-landscape-abstract-arrow-visible cnr-carousel-inline splide" data-bs-carousel-splide>
+        <div class="it-carousel-wrapper it-carousel-landscape-abstract cnr-carousel-inline splide" data-bs-carousel-splide>
           <div class="splide__track">
             <ul class="splide__list">
               <?php foreach (array_slice($cnr_cards, 0, 3) as $card) : ?>
@@ -249,9 +249,9 @@ $cnr_dipartimenti = array(
         <p class="cnr-section-summary mt-0">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
       </div>
     </div>
-    <div class="row">
-      <div class="col-12">
-        <div class="it-carousel-wrapper splide it-carousel-landscape-abstract-five-cols-arrow-visible" data-bs-carousel-splide data-splide='{"height":"auto"}'>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10 col-xl-9">
+        <div class="it-carousel-wrapper splide it-carousel-landscape-abstract-three-cols-arrow-visible" data-bs-carousel-splide data-splide='{"height":"auto"}'>
           <div class="splide__track pt-0">
             <ul class="splide__list">
               <?php

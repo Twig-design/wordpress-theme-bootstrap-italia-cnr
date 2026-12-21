@@ -46,7 +46,7 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -56,7 +56,7 @@ for ($i = 0; $i < 6; $i++) {
 </div>
 
 <!-- Intro centrata -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
@@ -70,15 +70,15 @@ for ($i = 0; $i < 6; $i++) {
 <!-- Press room -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale text-center">
-      <h2 class="it-card-title text-white mb-4">Sei un giornalista? Scopri la nostra Press room</h2>
-      <a class="btn btn-primary" href="#">Vai alla Press room</a>
+    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+      <h2 class="it-card-title text-white mb-0">Sei un giornalista? Scopri la nostra Press room</h2>
+      <a class="btn btn-primary mt-5" href="#">Vai alla Press room</a>
     </article>
   </div>
 </section>
 
 <!-- Le nostre mostre scientifiche -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-mostre-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-mostre-title">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12">
@@ -108,7 +108,7 @@ for ($i = 0; $i < 6; $i++) {
                       </div>
                       <footer class="it-card-footer">
                         <div class="it-card-taxonomy">
-                          <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                          <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                         </div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
@@ -128,20 +128,24 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Edu-gaming -->
-<section class="pb-5">
+<section class="cnr-banner-edu pb-5" aria-labelledby="cnr-edu-title">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale">
-      <div class="row">
-        <div class="col-12 col-md-6 col-lg-5">
-          <h2 class="it-card-title text-white mb-3">Edu-gaming</h2>
-          <div class="it-card-body">
-            <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-            <a class="btn btn-primary" href="#">Scopri di più</a>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+        <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-5">
+              <h2 class="it-card-title text-white mb-3">Edu-gaming</h2>
+              <div class="it-card-body">
+                <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+                <a class="btn btn-primary" href="#">Scopri di più</a>
+              </div>
+            </div>
           </div>
-        </div>
+          <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img">
+        </article>
       </div>
-      <img src="https://picsum.photos/seed/nature/800/600" class="tr-img" alt="">
-    </article>
+    </div>
   </div>
 </section>
 
@@ -185,20 +189,24 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Newsletter -->
-<section class="pb-5">
+<section class="cnr-banner-newsletter pt-5 pb-5" aria-labelledby="cnr-newsletter-title">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale">
-      <div class="row">
-        <div class="col-12 col-md-6 col-lg-5">
-          <h2 class="it-card-title text-white mb-3">Newsletter</h2>
-          <div class="it-card-body">
-            <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-            <a class="btn btn-primary" href="#">Scopri le newsletter del CNR</a>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+        <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-5">
+              <h2 class="it-card-title text-white mb-3">Newsletter</h2>
+              <div class="it-card-body">
+                <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+                <a class="btn btn-primary" href="#">Scopri le newsletter del CNR</a>
+              </div>
+            </div>
           </div>
-        </div>
+          <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img">
+        </article>
       </div>
-      <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img" alt="">
-    </article>
+    </div>
   </div>
 </section>
 

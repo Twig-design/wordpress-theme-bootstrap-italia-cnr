@@ -156,12 +156,11 @@ if (empty($cnr_cards)) {
                       <?php endif; ?>
                       <h3 class="it-card-title"><a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a></h3>
                       <div class="it-card-body">
-                        <p class="it-card-subtitle">di <?php echo esc_html($card['author']); ?></p>
                         <p class="it-card-text"><?php echo esc_html($card['text']); ?></p>
                       </div>
                       <footer class="it-card-footer">
                         <div class="it-card-taxonomy">
-                          <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                          <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                         </div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
@@ -242,7 +241,7 @@ if (empty($cnr_cards)) {
                       </div>
                       <div class="it-card-inline-content">
                         <div class="it-card-body">
-                          <h3 class="it-card-title mb-3"><a href="#"><?php echo esc_html($portal); ?></a></h3>
+                          <h3 class="it-card-title mb-3"><a href="#" class="text-decoration-none"><?php echo esc_html($portal); ?></a></h3>
                           <p class="it-card-subtitle mt-0 mb-3">Il catalogo delle ricerche</p>
                           <a href="#" class="it-card-link text-accent">Scopri di più</a>
                         </div>
@@ -264,7 +263,7 @@ if (empty($cnr_cards)) {
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10">
-        <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
+        <article class="it-card it-card-image it-card-height-full it-card-banner-media rounded-brand-lg shadow-sm bg-dark">
           <div class="row">
             <div class="col-12 col-md-6 col-lg-5">
               <h2 class="it-card-title text-white mb-3">Dona il 5x1000 alla Ricerca</h2>
