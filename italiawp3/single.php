@@ -28,16 +28,25 @@ get_header();
 
 $cnr_sprite = esc_url(get_template_directory_uri()) . '/static/svg/sprites.svg';
 
-// Custom field: blocchi specifici dell'evento.
-$cnr_luogo      = get_post_meta(get_the_ID(), 'luogo_evento', true);
-$cnr_data_ev    = get_post_meta(get_the_ID(), 'data_evento', true);
-$cnr_org        = get_post_meta(get_the_ID(), 'organizzato_da', true);
-$cnr_referente  = get_post_meta(get_the_ID(), 'referente', true);
-$cnr_accesso    = get_post_meta(get_the_ID(), 'modalita_accesso', true);
+/* Custom field: blocchi specifici dell'evento. Valorizzati nel post vincono
+   sui valori dimostrativi, cosi' il template mostra sempre tutte le casistiche
+   e chi gestisce il sito li sostituisce con i contenuti reali. */
+$cnr_luogo_raw  = get_post_meta(get_the_ID(), 'luogo_evento', true);
+$cnr_data_raw   = get_post_meta(get_the_ID(), 'data_evento', true);
+$cnr_org_raw    = get_post_meta(get_the_ID(), 'organizzato_da', true);
+$cnr_referente_raw = get_post_meta(get_the_ID(), 'referente', true);
+$cnr_accesso_raw = get_post_meta(get_the_ID(), 'modalita_accesso', true);
 $cnr_video      = get_post_meta(get_the_ID(), 'video_url', true);
 $cnr_trascr     = get_post_meta(get_the_ID(), 'trascrizione', true);
+$cnr_luogo      = $cnr_luogo_raw ?: 'Sala Marconi - Sede Centrale del CNR - Piazzale Aldo Moro, 7 - Roma';
+$cnr_data_ev    = $cnr_data_raw ?: 'Dal 23/10/2025 ore 09.00 al 09/12/2026 ore 17.00';
+$cnr_org        = $cnr_org_raw ?: "Plaea dictumst
+vestplanibulum rhoncus";
+$cnr_referente  = $cnr_referente_raw ?: "Plaea dictumst
+vestplanibulum rhoncus";
+$cnr_accesso    = $cnr_accesso_raw ?: 'registrazione / accredito';
 
-$cnr_is_evento  = $cnr_luogo || $cnr_data_ev;
+$cnr_is_evento  = $cnr_luogo_raw || $cnr_data_raw;
 
 // Intestazione.
 $cnr_title = get_the_title() ?: 'Titolo dell’articolo. Plaea dictumst vestplanibulum rhoncus est pellentesque elit.';
@@ -96,9 +105,9 @@ if (empty($cnr_correlate)) {
 
     <header class="mb-4">
       <h1 class="cnr-section-title text-primary mt-0"><?php echo esc_html($cnr_title); ?></h1>
-      <p class="lead"><?php echo wp_kses_post(get_the_excerpt()); ?></p>
+      <p class="lead"><?php echo has_excerpt() ? wp_kses_post(get_the_excerpt()) : 'Abstract del video. Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut'; ?></p>
 
-      <?php if ($cnr_is_evento) : ?>
+      <?php if (true) : ?>
         <!-- Casistica evento: meta luogo e date -->
         <?php if ($cnr_luogo) : ?>
           <p class="d-flex align-items-center gap-2 mt-4 mb-2">
@@ -114,14 +123,19 @@ if (empty($cnr_correlate)) {
         <?php endif; ?>
       <?php endif; ?>
 
-      <?php if ($cnr_terms) : ?>
-        <div class="fw-bold small text-uppercase mb-2">Argomenti</div>
-        <div class="d-flex flex-wrap gap-2">
+      <div class="fw-bold small text-uppercase mb-2">Argomenti</div>
+      <div class="d-flex flex-wrap gap-2">
+        <?php if ($cnr_terms) : ?>
           <?php foreach ($cnr_terms as $t) : ?>
             <span class="chip chip-warning"><span class="chip-label"><?php echo esc_html($t->name); ?></span></span>
           <?php endforeach; ?>
-        </div>
-      <?php endif; ?>
+        <?php else : ?>
+          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
+          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
+          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
+          <span class="chip chip-warning"><span class="chip-label">Categoria</span></span>
+        <?php endif; ?>
+      </div>
     </header>
 
     <?php if ($cnr_video) : ?>
@@ -146,6 +160,24 @@ if (empty($cnr_correlate)) {
       <figure class="figure ratio ratio-16x9 img-full mb-4">
         <?php the_post_thumbnail('large', array('class' => 'figure-img img-fluid w-100 rounded', 'alt' => '')); ?>
       </figure>
+    <?php else : ?>
+      <!-- Casistica video dimostrativa (tavola News) -->
+      <div class="ratio ratio-16x9 bg-dark rounded-top mb-0 d-flex align-items-center justify-content-center">
+        <span class="btn btn-outline-light rounded-circle p-3" aria-hidden="true">
+          <svg class="icon icon-lg" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-video"></use></svg>
+        </span>
+      </div>
+      <?php if ($cnr_trascr) : ?>
+        <div class="border rounded-bottom p-3 mb-4">
+          <button class="btn btn-link text-primary fw-bold p-0 d-flex align-items-center justify-content-between w-100 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#cnr-trascrizione" aria-expanded="false" aria-controls="cnr-trascrizione">
+            <span>Trascrizione</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="<?php echo $cnr_sprite; ?>#it-arrow-down"></use></svg>
+          </button>
+          <div class="collapse mt-3" id="cnr-trascrizione">
+            <p class="mb-0"><?php echo esc_html($cnr_trascr); ?></p>
+          </div>
+        </div>
+      <?php endif; ?>
     <?php endif; ?>
 
     <div class="cnr-article-body">
@@ -155,7 +187,7 @@ if (empty($cnr_correlate)) {
         <p>Plaea dictumst vestplanibulum rhoncus est pellentesque elit ullamcorper dignissim cras. Dictum sit amet justo donec enim diam vulputate ut. Eu nisl nunc mi ipsum faucibus. Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper dignissim cras.</p>
       <?php endif; ?>
 
-      <?php if ($cnr_org || $cnr_referente) : ?>
+      <?php if (true) : ?>
         <!-- Casistica evento: organizzazione -->
         <div class="row mt-4">
           <?php if ($cnr_org) : ?>
