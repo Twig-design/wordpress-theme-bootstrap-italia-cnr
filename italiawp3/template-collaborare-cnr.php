@@ -20,7 +20,7 @@ $cnr_accordi = array('Università', 'Pubblici e privati', 'Accordi stipulati');
   <div class="img-responsive-wrapper">
     <div class="img-responsive">
       <div class="img-wrapper">
-        <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" alt="">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/static/img/hero-pagine.jpg" alt="">
       </div>
     </div>
   </div>

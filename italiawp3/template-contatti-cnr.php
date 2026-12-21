@@ -58,7 +58,7 @@ $cnr_strutture = array(
 ?>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -68,7 +68,7 @@ $cnr_strutture = array(
 </div>
 
 <!-- Recapiti -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-contatti-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-contatti-title">
   <div class="container text-center">
     <h1 id="cnr-contatti-title" class="cnr-section-title text-primary mt-0 mb-4">Contatti</h1>
     <p class="mb-4">
@@ -86,23 +86,23 @@ $cnr_strutture = array(
 <!-- Card URP -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
       <h2 class="it-card-title text-white mb-3">Unità Relazionali con il Pubblici</h2>
-      <p class="it-card-text text-white mb-4">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
-      <a class="btn btn-primary" href="#">Suggerimenti, reclami, elogi, quesiti</a>
+      <p class="it-card-text text-white mt-0 mb-0">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
+      <a class="btn btn-primary mt-5" href="#">Suggerimenti, reclami, elogi, quesiti</a>
     </article>
   </div>
 </section>
 
 <!-- Strutture del CNR -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-strutture-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-strutture-title">
   <div class="container">
-    <h2 id="cnr-strutture-title" class="cnr-section-title text-primary text-center mt-0 mb-5">Strutture del CNR</h2>
+    <h2 id="cnr-strutture-title" class="cnr-section-title text-primary text-center mt-0 mb-3">Strutture del CNR</h2>
 
     <?php foreach ($cnr_strutture as $gruppo) : ?>
       <div class="mb-5">
-        <h3 class="h4 text-primary text-center"><?php echo esc_html($gruppo['titolo']); ?></h3>
-        <p class="text-center mb-4">Vestibulum hendrerit ultrices nibh, sed pharetra lacus ultrices eget.</p>
+        <h3 class="h4 text-primary text-center mb-2"><?php echo esc_html($gruppo['titolo']); ?></h3>
+        <p class="text-center mb-4 mt-0">Vestibulum hendrerit ultrices nibh, sed pharetra lacus ultrices eget.</p>
         <div class="accordion" id="cnr-accordion-<?php echo esc_attr($gruppo['id']); ?>">
           <div class="accordion-item">
             <h4 class="accordion-header no_toc" id="cnr-heading-<?php echo esc_attr($gruppo['id']); ?>-0">
@@ -144,16 +144,16 @@ $cnr_strutture = array(
 <!-- Card URP (seconda occorrenza come da tavola) -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
       <h2 class="it-card-title text-white mb-3">Unità Relazionali con il Pubblici</h2>
-      <p class="it-card-text text-white mb-4">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
-      <a class="btn btn-primary" href="#">Suggerimenti, reclami, elogi, quesiti</a>
+      <p class="it-card-text text-white mt-0 mb-0">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
+      <a class="btn btn-primary mt-5" href="#">Suggerimenti, reclami, elogi, quesiti</a>
     </article>
   </div>
 </section>
 
 <!-- Staff web -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container text-center">
     <h2 class="cnr-section-title text-primary mt-0">Comunicare con lo Staff di WWW.CNR.IT su cose legate al sito web</h2>
     <p class="mx-auto" style="max-width:50rem">
