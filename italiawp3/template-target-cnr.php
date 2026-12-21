@@ -46,7 +46,7 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Breadcrumb -->
-<div class="container-xxl pt-4">
+<div class="container-xxl pt-5">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span class="separator" aria-hidden="true">/</span></li>
@@ -56,27 +56,27 @@ for ($i = 0; $i < 6; $i++) {
 </div>
 
 <!-- L'impatto sulla società -->
-<section class="pt-4 pb-5">
+<section class="pt-5 pb-5">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
         <h2 class="cnr-section-title text-primary mt-0">L’impatto sulla società</h2>
-        <p class="mx-auto" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
+        <p class="mx-auto mt-0 mb-0" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
       </div>
     </div>
   </div>
 </section>
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-banner-full it-card-height-full rounded shadow-sm bg-dark text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <p class="it-card-text text-white mb-0 mx-auto" style="max-width:50rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
     </article>
   </div>
 </section>
 
 <!-- Mostre ed Edu-gaming -->
-<section class="cnr-section-valorizzare-risultati bg-dark pt-5 pb-5" aria-labelledby="cnr-mostre-title">
-  <div class="container-xxl">
+<section class="cnr-section-mostre pt-5 pb-5" aria-labelledby="cnr-mostre-title">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-mostre-title" class="cnr-section-title text-white mt-0">Mostre ed Edu-gaming</h2>
@@ -92,10 +92,10 @@ for ($i = 0; $i < 6; $i++) {
                 <li class="splide__slide lined_slide">
                   <div class="it-single-slide-wrapper h-100 p-2">
                     <article class="it-card it-card-inline it-card-image it-card-height-full rounded shadow-sm">
-                      <div class="it-card-inline-content">
-                        <h3 class="it-card-title no_toc"><a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a></h3>
-                        <footer class="it-card-footer flex-column align-items-start">
-                          <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a></div>
+                      <div class="it-card-inline-content gap-1">
+                        <h3 class="it-card-title no_toc mb-2"><a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a></h3>
+                        <footer class="it-card-footer flex-column align-items-start gap-1 mt-0">
+                          <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a></div>
                           <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                         </footer>
                       </div>
@@ -119,8 +119,8 @@ for ($i = 0; $i < 6; $i++) {
 </section>
 
 <!-- Eventi -->
-<section class="pt-4 pb-5" aria-labelledby="cnr-target-eventi-title">
-  <div class="container-xxl">
+<section class="pt-5 pb-5" aria-labelledby="cnr-target-eventi-title">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-target-eventi-title" class="cnr-section-title text-primary mt-0">Eventi</h2>
@@ -138,11 +138,9 @@ for ($i = 0; $i < 6; $i++) {
                     <article class="it-card it-card-height-full rounded shadow-sm">
                       <h3 class="it-card-title"><a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a></h3>
                       <div class="it-card-body">
-                        <p class="it-card-subtitle">di <?php echo esc_html($card['author']); ?></p>
                         <p class="it-card-text"><?php echo esc_html($card['text']); ?></p>
                       </div>
-                      <footer class="it-card-footer">
-                        <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a></div>
+                      <footer class="it-card-footer justify-content-start">
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
                     </article>
@@ -159,7 +157,7 @@ for ($i = 0; $i < 6; $i++) {
 
 <!-- News -->
 <section class="cnr-section-dip-eventi pt-5 pb-5" aria-labelledby="cnr-target-news-title">
-  <div class="container-xxl">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-target-news-title" class="cnr-section-title text-primary mt-0">News</h2>
@@ -187,7 +185,7 @@ for ($i = 0; $i < 6; $i++) {
                         <p class="it-card-text"><?php echo esc_html($card['text']); ?></p>
                       </div>
                       <footer class="it-card-footer">
-                        <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a></div>
+                        <div class="it-card-taxonomy"><a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a></div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
                     </article>
@@ -210,9 +208,9 @@ for ($i = 0; $i < 6; $i++) {
   <div class="container-xxl">
     <div class="row">
       <div class="col-12 text-center">
-        <h2 class="cnr-section-title text-primary mt-0">Editoria</h2>
-        <p class="mx-auto" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-        <a class="btn btn-primary mt-3" href="#">Scopri tutte le pubblicazioni scientifiche</a>
+        <h2 class="cnr-section-title text-primary mt-0 mb-3">Editoria</h2>
+        <p class="mx-auto mt-0 mb-0" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+        <a class="btn btn-primary mt-5" href="#">Scopri tutte le pubblicazioni scientifiche</a>
       </div>
     </div>
   </div>

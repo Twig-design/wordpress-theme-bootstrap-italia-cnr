@@ -27,6 +27,10 @@
 ;margin-bottom:420px}
 .cnr-section-dip-progetti:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
 .cnr-section-dip-progetti .hp-cards{margin-top:16px;margin-bottom:-460px}
+.cnr-section-mostre{position:relative;background: linear-gradient(90deg, rgba(0, 89, 179, 0.9) 50%, rgba(0, 15, 31, 1) 100%);
+;margin-bottom:200px}
+.cnr-section-mostre:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
+.cnr-section-mostre .hp-cards{margin-top:16px;margin-bottom:-240px}
 .cnr-section-valorizzare-risultati{position:relative;background:linear-gradient(90deg, rgba(0, 89, 179, 0.9) 50%, rgba(0, 15, 31, 1) 100%);margin-bottom:420px}
 .cnr-section-valorizzare-risultati:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
 .cnr-section-valorizzare-risultati .hp-cards{margin-top:16px;margin-bottom:-450px}
