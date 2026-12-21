@@ -35,8 +35,8 @@ $cnr_dipartimenti = array(
   array('nome' => 'Fisica e materia', 'slug' => 'fisica-e-materia'),
   array('nome' => 'Chimica e tecnologia dei materiali', 'slug' => 'chimica-e-tecnologia-dei-materiali'),
   array('nome' => 'Ingegneria, ICT, energia e trasporti', 'slug' => 'ingegneria-ict-energia-e-trasporti'),
-  array('nome' => 'Bio e agroalimentare', 'slug' => 'bio-e-agroalimentare'),
   array('nome' => 'Scienze umane e patrimonio culturale', 'slug' => 'scienze-umane-e-patrimonio-culturale'),
+  array('nome' => 'Bio e agroalimentare', 'slug' => 'bio-e-agroalimentare'),
 );
 ?>
 
@@ -78,22 +78,22 @@ $cnr_dipartimenti = array(
     <div class="row">
       <div class="col-12 text-center">
         <h2 class="cnr-section-title text-primary mt-0">La ricerca CNR</h2>
-        <p class="mx-auto" style="max-width:60rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
+        <p class="mx-auto">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
       </div>
     </div>
   </div>
 </section>
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale text-center">
-      <p class="it-card-text text-white mb-0 mx-auto" style="max-width:50rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
+    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+      <p class="it-card-text text-white mb-0 mx-auto" style="max-width:36rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
     </article>
   </div>
 </section>
 
 <!-- I progetti di Ricerca -->
 <section class="pt-4 pb-5" aria-labelledby="cnr-progetti-title">
-  <div class="container-xxl">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <h2 id="cnr-progetti-title" class="cnr-section-title text-primary mt-0">I progetti di Ricerca</h2>
@@ -118,12 +118,11 @@ $cnr_dipartimenti = array(
                       </div>
                       <h3 class="it-card-title"><a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a></h3>
                       <div class="it-card-body">
-                        <p class="it-card-subtitle">di <?php echo esc_html($card['author']); ?></p>
                         <p class="it-card-text"><?php echo esc_html($card['text']); ?></p>
                       </div>
                       <footer class="it-card-footer">
                         <div class="it-card-taxonomy">
-                          <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                          <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                         </div>
                         <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                       </footer>
@@ -136,27 +135,31 @@ $cnr_dipartimenti = array(
         </div>
       </div>
       <div class="col-12 text-center pt-4">
-        <a class="btn btn-primary" href="#">Scopri tutti i progetti</a>
+        <a class="btn btn-primary" href="#">Scopri tutti i progetti di ricerca</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Bandi e dottorati -->
-<section class="pb-5">
+<section class="cnr-banner-bandi pb-5" aria-labelledby="cnr-bandi-title">
   <div class="container">
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm bg-dark cnr-card-orizzontale">
-      <div class="row">
-        <div class="col-12 col-md-6 col-lg-5">
-          <h2 class="it-card-title text-white mb-3">Bandi e dottorati</h2>
-          <div class="it-card-body">
-            <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
-            <a class="btn btn-primary" href="#">Scopri di più</a>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+        <article class="it-card it-card-image it-card-height-full rounded-brand-lg shadow-sm bg-dark">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-5">
+              <h2 class="it-card-title text-white mb-3">Bandi e dottorati</h2>
+              <div class="it-card-body">
+                <p class="it-card-text text-white mb-4">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis.</p>
+                <a class="btn btn-primary" href="#">Scopri di più</a>
+              </div>
+            </div>
           </div>
-        </div>
+          <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img">
+        </article>
       </div>
-      <img src="/wp-content/uploads/2026/12/Header_IMG_2x.jpg" class="tr-img" alt="">
-    </article>
+    </div>
   </div>
 </section>
 
@@ -186,7 +189,7 @@ $cnr_dipartimenti = array(
 </section>
 
 <!-- Le nostre infrastrutture di ricerca -->
-<section class="pb-5" aria-labelledby="cnr-infrastrutture-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-infrastrutture-title">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12">
@@ -196,23 +199,24 @@ $cnr_dipartimenti = array(
     </div>
     <div class="row">
       <div class="col-12">
-        <div class="it-carousel-wrapper it-carousel-landscape-abstract cnr-carousel-inline splide" data-bs-carousel-splide>
+        <div class="it-carousel-wrapper it-carousel-landscape-abstract-arrow-visible cnr-carousel-inline splide" data-bs-carousel-splide>
           <div class="splide__track">
             <ul class="splide__list">
               <?php foreach (array_slice($cnr_cards, 0, 3) as $card) : ?>
                 <li class="splide__slide">
                   <div class="it-single-slide-wrapper p-2">
-                    <article class="it-card it-card-inline it-card-inline-rounded it-card-image rounded shadow-sm">
+                    <article class="it-card it-card-inline it-card-inline-rounded it-card-image shadow-sm">
                       <div class="it-card-inline-content">
                         <h3 class="it-card-title it-card-title-lg no_toc">
                           <a href="<?php echo esc_url($card['url']); ?>"><?php echo esc_html($card['title']); ?></a>
                         </h3>
                         <div class="it-card-body">
+                          <p class="it-card-subtitle">di <?php echo esc_html($card['author']); ?></p>
                           <p class="it-card-text"><?php echo esc_html($card['text']); ?></p>
                         </div>
                         <footer class="it-card-footer">
                           <div class="it-card-taxonomy">
-                            <a href="#" class="it-card-category it-card-link"><?php echo esc_html($card['cat']); ?></a>
+                            <a href="#" class="it-card-category it-card-link text-info"><?php echo esc_html($card['cat']); ?></a>
                           </div>
                           <time class="it-card-date"><?php echo esc_html($card['date']); ?></time>
                         </footer>
@@ -237,7 +241,7 @@ $cnr_dipartimenti = array(
 </section>
 
 <!-- I portali del CNR -->
-<section class="pb-5" aria-labelledby="cnr-portali-title">
+<section class="pt-5 pb-5" aria-labelledby="cnr-portali-title">
   <div class="container-xxl">
     <div class="row">
       <div class="col-12">

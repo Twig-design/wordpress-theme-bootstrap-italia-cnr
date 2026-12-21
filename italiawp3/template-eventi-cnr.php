@@ -60,7 +60,7 @@ $cnr_categorie = array('Category', 'Category', 'Category', 'Category', 'Category
     </div>
     <div class="row">
       <div class="col-12">
-        <div class="it-carousel-wrapper it-carousel-landscape-abstract cnr-carousel-inline splide" data-bs-carousel-splide>
+        <div class="it-carousel-wrapper it-carousel-landscape-abstract-arrow-visible cnr-carousel-inline splide" data-bs-carousel-splide>
           <div class="splide__track">
             <ul class="splide__list">
               <?php foreach ($cnr_evidenza as $card) : ?>
