@@ -86,7 +86,7 @@ $cnr_strutture = array(
 <!-- Card URP -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <h2 class="it-card-title text-white mb-3">Unità Relazionali con il Pubblici</h2>
       <p class="it-card-text text-white mt-0 mb-0">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
       <a class="btn btn-primary mt-5" href="#">Suggerimenti, reclami, elogi, quesiti</a>
@@ -144,7 +144,7 @@ $cnr_strutture = array(
 <!-- Card URP (seconda occorrenza come da tavola) -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <h2 class="it-card-title text-white mb-3">Unità Relazionali con il Pubblici</h2>
       <p class="it-card-text text-white mt-0 mb-0">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
       <a class="btn btn-primary mt-5" href="#">Suggerimenti, reclami, elogi, quesiti</a>

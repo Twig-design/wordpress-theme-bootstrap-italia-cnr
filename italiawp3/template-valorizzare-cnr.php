@@ -58,7 +58,7 @@ get_header();
 <!-- Banner programmi -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <h2 class="it-card-title text-white mb-0">Come si supporta una rete scientifica? Scopri i programmi</h2>
       <a class="btn btn-primary mt-5" href="#">Scopri il supporto alla rete scientifica</a>
     </article>

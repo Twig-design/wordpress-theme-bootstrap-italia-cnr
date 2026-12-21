@@ -70,7 +70,7 @@ for ($i = 0; $i < 6; $i++) {
 <!-- Press room -->
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <h2 class="it-card-title text-white mb-0">Sei un giornalista? Scopri la nostra Press room</h2>
       <a class="btn btn-primary mt-5" href="#">Vai alla Press room</a>
     </article>

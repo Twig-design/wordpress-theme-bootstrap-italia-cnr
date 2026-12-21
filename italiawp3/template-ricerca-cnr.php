@@ -85,7 +85,7 @@ $cnr_dipartimenti = array(
 </section>
 <section class="pb-5">
   <div class="container">
-    <article class="it-card it-card-height-full rounded-brand-lg shadow-sm bg-dark cnr-card-orizzontale text-center">
+    <article class="it-card it-card-banner-full it-card-height-full rounded-brand-lg shadow-sm bg-dark text-center">
       <p class="it-card-text text-white mb-0 mx-auto" style="max-width:36rem">Diam adipiscing vulputate suspendisse egestas varius enim. Arcu vulputate sapien varius sociis faucibus massa orci. Pellentesque habitant in velit urna, cras consectetur sagittis facilisis. Faucibus id commodo, integer sagittis, amet id ipsum sit nunc. Sem parturient ultrices ac, quam. Malesuada nunc nunc, diam iaculis duis.</p>
     </article>
   </div>

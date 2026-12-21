@@ -33,11 +33,9 @@
 .cnr-section-valorizzare-risultati:before{content:"";display:block;position:absolute;top:0;right:0;height:100%;width:520px;opacity:.1;background-image:url('/wp-content/uploads/2026/12/Particelle-White-1.png');background-size:cover;background-repeat:no-repeat;background-position:center left;}
 .cnr-section-valorizzare-risultati .hp-cards{margin-top:16px;margin-bottom:-450px}
 .cnr-section-dip-eventi{background-color:var(--bsi-theme-primary-lighter);}
-/* Card banner piena senza immagine (Press room, URP, banner intro): gradiente e padding.
-   Le card con immagine usano la variante di libreria .it-card-banner-media. */
-.cnr-card-orizzontale{padding:48px;position:relative;overflow:hidden;background:linear-gradient(90deg, #002F5F 50%, #000F1F 100%) !important;}
+/* Card banner (piena .it-card-banner-full e con media .it-card-banner-media):
+   regole nel design system. */
 .cnr-article-body h2,.cnr-article-body h3{margin-top:var(--bsi-spacing-lg);margin-bottom:var(--bsi-spacing-sm);}
-@media(max-width:575px){.cnr-card-orizzontale{padding:24px;}}
 .cnr-dip-logo{font-size:4.5rem;font-weight:700;line-height:1;color:var(--bsi-primary);letter-spacing:-0.02em;}
 .cnr-dip-subtitle,.cnr-dip-name{color:#5B3FA8;line-height:1.2;}
 /* Larghezza piena per il carosello 1 colonna; frecce e larghezza derivano dalla
@@ -50,7 +48,6 @@
 /* Sposta il padding-top del footer dentro il blocco blu, evitando la fascia bianca */
 #footer.it-footer{padding-top:0;}
 #footer .it-footer-main{padding-top:48px;}
-.cnr-card-orizzontale.text-center>.btn{align-self:center;}
 /* Hero pagine CNR: occhiello senza maiuscole/grassetto e nessuna altezza minima */
 .it-hero-wrapper .it-hero-text-wrapper .it-category{font-weight:400;text-transform:none;}
 @media(min-width:768px){.it-hero-wrapper{min-height:0;}}
